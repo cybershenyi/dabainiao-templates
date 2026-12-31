@@ -35,3 +35,19 @@ Figme 和 FigCraft 用户可以复制一个独立画板，保留三个独立的�
 4. 发起 Pull Request。写明模板 ID、分类和变化，附浅色、深色、长地址和无定位时的效果。未验证的项目请如实标注。维护者检查后合并，用户刷新即可看到兼容更新。
 
 请勿提交账号、密钥、真实个人数据、外部资源请求或可执行脚本。示意稿不构成时间、地点、身份或考勤真实性证明。
+
+## 维护者如何对照 Figme 改稿
+
+母版画板用「模板 ID + 两个空格 + 中点 + 两个空格 + 名称」命名，例如 `frame518  ·  001`。保存后在仓库根目录执行以下命令，路径替换为自己的文件。
+
+```sh
+python3 figme_check.py 项目.figcraft ../figme-state.json --record
+python3 figme_check.py 项目.figcraft ../figme-state.json
+python3 figme_check.py 项目.figcraft ../figme-state.json --draft001 ../候选001.json
+```
+
+首次对齐或已核对并发布后才用 --record。日常比较用第二条命令。它根据画板、子图层及关联组件识别变化，移动或重命名也可能触发提示。指纹留在本机，不随作品提交。
+
+第三条命令用于当前项目的 001 实例。它只转换三排显示开关和已支持的品牌标志，差异写入新的候选文件。它不会把示例地址和拍摄参数写成常量。品牌编号见 logos.json。其他画板的改动请根据 capabilities.json 或 frame_option 手动映射。核对预览与配置后再发布，保存设计稿不会自动推送。
+
+本地核对索引、预览摘要与版本时，先运行 `python3 index.py`，再运行 `python3 verify.py origin/main`。仅校验当前文件可省略 origin/main。校验通过后仍需检查预览是否反映真实布局。

@@ -80,6 +80,8 @@ def validate(item, uid):
         if (not set(item) <= COMMON | {'frame'} or not integer(base, -518, -501)
                 or not isinstance(args, dict)):
             raise ValueError(f'{uid}: invalid frame')
+        if base==-518 and all(args.get('row'+str(i))==0 for i in (1,2,3)):
+            raise ValueError('至少显示一排')
         for key, value in args.items():
             if not frame_option(base, key, value):
                 raise ValueError(f'{uid}: unsupported frame option {key}')
@@ -125,8 +127,8 @@ def main():
             assignments[uid] = cid
     result, ids = [], set()
     paths = sorted((ROOT / 'templates').glob('*.json'))
-    if not 1 <= len(paths) <= 128:
-        raise ValueError('Expected 1 to 128 templates')
+    if not 1 <= len(paths) <= 512:
+        raise ValueError('Expected 1 to 512 templates')
     for path in paths:
         uid = path.stem
         if uid in EXCLUDED:
@@ -151,9 +153,10 @@ def main():
         raise ValueError("Missing template")
     result.sort(key=lambda r: list(assignments).index(r["id"]))
     raw = (json.dumps({'schema': 1, 'categories': categories, 'templates': result}, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
-    if len(raw) > 192 * 1024:
+    if len(raw) > 512 * 1024:
         raise ValueError('Index too large')
     legacy = [r for r in result if json.loads((ROOT/r['template']).read_text(encoding='utf8')).get('native') is not True]
+    if len(legacy)>128:raise ValueError('Legacy index limit')
     (ROOT / 'index.json').write_text(json.dumps(dict(schema=1,categories=categories,templates=legacy),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     target = ROOT / 'catalog.json'
     if not target.exists() or target.read_bytes() != raw:

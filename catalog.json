@@ -220,11 +220,11 @@
       "category": "tx",
       "name": "电子时钟",
       "description": "电子时钟配一行可编辑的短句",
-      "version": 1,
+      "version": 2,
       "kind": "frame",
       "template": "templates/frame509.json",
       "thumbnail": "previews/frame509.png",
-      "sha256": "37f373e07132f3203df180267e29483f9df0ce907f200057d9fc3789afd2347e",
+      "sha256": "c1a24357a28b26d0e0b157038a210a7dd470dbcd47acb7d5a0572e4f7e678bb5",
       "thumbnailSha256": "b8c1fad62628d1512351d9b5403d285a1a43361d34a7932beec047de168f97fd"
     },
     {
