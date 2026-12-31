@@ -41,6 +41,8 @@ def frame_option(base, key, value):
         return base in (-503, -506) and integer(value, 0, 3 if base == -503 else 1)
     if key in ('row1', 'row2', 'row3'):
         return base == -518 and integer(value, 0, 47)
+    if key in ('row1Font', 'row2Font', 'row3Font'):
+        return base == -518 and integer(value, 0, 8)
     if key in ('row1Text', 'row2Text', 'row3Text'):
         return base == -518 and text(value, 42)
     if key in FLAGS:
@@ -83,6 +85,8 @@ def validate(item, uid):
         if base==-518 and all(args.get('row'+str(i))==0 for i in (1,2,3)):
             raise ValueError('至少显示一排')
         for key, value in args.items():
+            if key in ('row1Font','row2Font','row3Font') and args.get(key[:4],int(key[3])) not in (2,3,4,5,6,7,8,10,11,12,13,14):
+                raise ValueError(f'{uid}: font requires a text row')
             if not frame_option(base, key, value):
                 raise ValueError(f'{uid}: unsupported frame option {key}')
     elif (not set(item) <= COMMON | {'style', 'corner', 'accent', 'fields'}
@@ -125,7 +129,7 @@ def main():
             if uid in assignments or uid in EXCLUDED:
                 raise ValueError("Duplicate or retired template " + uid)
             assignments[uid] = cid
-    result, ids = [], set()
+    result, ids, legacy = [], set(), []
     paths = sorted((ROOT / 'templates').glob('*.json'))
     if not 1 <= len(paths) <= 512:
         raise ValueError('Expected 1 to 512 templates')
@@ -149,13 +153,15 @@ def main():
         row.update(template='templates/' + path.name, thumbnail='previews/' + img.name,
                    sha256=hashlib.sha256(data).hexdigest(), thumbnailSha256=hashlib.sha256(png).hexdigest())
         result.append(row)
+        if not item.get('native') and not any(k.endswith('Font') for k in item.get('frame',{})):
+            legacy.append(row)
     if set(assignments) != {row['id'] for row in result}:
         raise ValueError("Missing template")
     result.sort(key=lambda r: list(assignments).index(r["id"]))
     raw = (json.dumps({'schema': 1, 'categories': categories, 'templates': result}, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
     if len(raw) > 512 * 1024:
         raise ValueError('Index too large')
-    legacy = [r for r in result if json.loads((ROOT/r['template']).read_text(encoding='utf8')).get('native') is not True]
+    legacy.sort(key=lambda r: list(assignments).index(r['id']))
     if len(legacy)>128:raise ValueError('Legacy index limit')
     (ROOT / 'index.json').write_text(json.dumps(dict(schema=1,categories=categories,templates=legacy),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     target = ROOT / 'catalog.json'

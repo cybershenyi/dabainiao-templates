@@ -43,7 +43,9 @@ def propose001(nodes, layer, template):
     if not any(props[k] for k in flags):raise ValueError('请保留至少一排')
     old=template['frame'].copy()
     for i,key in enumerate(flags):
-        template['frame']['row'+str(i+1)]=values[i] if props[key] else 0
+        row='row'+str(i+1)
+        template['frame'][row]=values[i] if props[key] else 0
+        if not props[key] or i==0:template['frame'].pop(row+'Font',None)
     if old!=template['frame']:template['version']+=1
     return template
 

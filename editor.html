@@ -3,33 +3,62 @@
 <title>大白鸟 · 001 三排水印</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182531;font:16px/1.55 system-ui,sans-serif}main{max-width:1020px;margin:auto;padding:28px}section{display:grid;grid-template-columns:1fr 1fr;gap:24px}article,aside{background:white;padding:22px;border-radius:20px}label{display:block;margin:14px 0 5px}input,select,button{font:inherit;color:inherit;border:1px solid #ccd3de;border-radius:10px;background:transparent;padding:9px;width:100%;margin-top:4px}button{background:#ffca05;color:#151d29;border:none;cursor:pointer;font-weight:600;padding:12px}button+button{background:#e6ebf1}canvas{width:100%;border-radius:14px}small,p{color:#536373}h1{margin:0}#msg{color:#a23618}input:invalid{border-color:#c73c35}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #358ad8} @media(max-width:700px){section{display:flex;flex-direction:column}main{padding:14px}article,aside{padding:14px}}@media(prefers-color-scheme:dark){body{background:#1b1c20;color:#f8fafb}article,aside,option{background:#272a30}small,p{color:#c3c8d1}#msg{color:#ffb6a9}button+button{background:#414854;color:white}}
+article,aside,form,#rows>div{min-width:0}#hint:not([hidden]){display:block;margin-bottom:12px}#rows>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;padding:10px 0;border-top:1px solid #8996a844}
+#rows{margin-top:18px}#rows label{margin:2px 0;min-width:0}
+#rows label:first-child{font-weight:600}#rows select{font-weight:400}
+#rows label:only-child,#rows label:has(+ label[hidden]),#rows input{grid-column:1/-1}
+#rows input{margin-top:8px}#rows select{min-width:0;text-overflow:ellipsis}
+#rows small{font-weight:400}aside{align-self:start;position:sticky;top:16px}
+select:hover,input:hover{border-color:#8092a6}button:hover{filter:brightness(.96)}
+@media(max-width:700px){aside{position:static}#rows>div{gap:0 8px}#rows select{font-size:14px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark}input,select{border-color:#697487}}
 </style>
-<main><h1>001 · 三排水印</h1><p>选择每一排的内容。动态字段使用示例值，成片由手机填入。文件只在本机处理。</p>
+<main><h1>001 · 三排水印</h1><p>每排可单独设置内容和字体。动态字段使用示例值，成片由手机填入。文件只在本机处理。</p>
 <section><article><form id="form">
 <label>模板 ID<input id="uid" pattern="[a-zA-Z0-9][a-zA-Z0-9_\-]{0,63}" value="my-first-frame" required maxlength="64"></label>
 <label>显示名称<input id="title" value="漫游手记" required maxlength="64"></label>
 <label>版本号<input id="ver" type="number" min="1" max="2147483647" value="1" required></label>
 <div id="rows"></div><label>导入本编辑器的 JSON 或 SVG<input id="file" type="file" accept=".json,.svg"></label></form><div id="msg" role="status"></div></article>
-<aside><canvas width="800" height="600" id="art" aria-label="水印预览"></canvas><p>示意预览不含品牌图形。字体、字距与最终排版请在应用内核对。</p>
-<button id="json">下载模板 JSON</button><button id="png">下载预览 PNG</button><button id="svg">下载可编辑 SVG</button>
+<aside><canvas width="800" height="600" id="art" aria-label="水印预览"></canvas><p>品牌标志用文字占位。电脑缺少指定字体时会用相近字体预览，手机按模板设置排版。</p>
+<small id="hint" hidden>自选字体需要支持分排字体的新版相机。旧版请将字体设回「模板默认」。</small><button id="json">下载模板 JSON</button><button id="png">下载预览 PNG</button><button id="svg">下载可编辑 SVG</button>
 <p>投稿时把前两个文件分别放入 templates 和 previews，再登记分类。SVG 可选。修改已有作品时保留 ID，并提高版本号。</p></aside></section></main>
 <script>
 'use strict'
 const $=id=>document.getElementById(id)
 const names=['隐藏','品牌标志','镜头参数','时间和地点','机型','日期时间','地点','经纬度','自定文字','哈苏字标','天气','焦距','光圈','快门','感光度']
 const sample=['','品牌标志','23 mm   ƒ/2.0   1/500   ISO 100','2026.05.18   日光公园','相机型号','2026.05.18 16:30','日光公园','纬度 · 经度','','哈苏字标','晴  22°C','23 mm','ƒ/2.0','1/500','ISO 100']
+// Stable IDs shared with PersonalFrame and the catalog validator.
+const fonts=[
+ ['模板默认',"'Bahij Janna','OPPO Sans 4.0',sans-serif",400],
+ ['系统黑体','sans-serif',400],
+ ['黑体加粗','sans-serif',700],
+ ['等宽数字','monospace',400],
+ ['人文宋 55',"'HYXinRenWenSong 55W','Songti SC',SimSun,serif",400],
+ ['人文宋 75',"'HYXinRenWenSong 75W','Songti SC',SimSun,serif",700],
+ ['OPPO Sans',"'OPPO Sans 4.0','PingFang SC',sans-serif",400],
+ ['Janna',"'Bahij Janna','Trebuchet MS',sans-serif",400],
+ ['Janna 加粗',"'Bahij Janna','Trebuchet MS',sans-serif",700]
+]
+const canStyle=v=>v!==0&&v!==1&&v!==9
 const art=$('art'),ctx=art.getContext('2d'),rows=[1,2,3]
 for(const i of rows){
  const label=document.createElement('label'),sel=document.createElement('select'),custom=document.createElement('input')
  label.textContent='第 '+i+' 排';sel.id='row'+i
  names.forEach((name,k)=>sel.add(new Option(name,k)))
  sel.value=[8,2,3][i-1];custom.id='text'+i;custom.maxLength=42;custom.value=i===1?'漫游手记':'';custom.placeholder='自定文字，最多 42 个字符'
- label.append(sel,custom);$('rows').append(label)
+ const group=document.createElement('div'),fontLabel=document.createElement('label'),font=document.createElement('select')
+ fontLabel.textContent='字体';font.id='font'+i;font.setAttribute('aria-label','第 '+i+' 排字体')
+ fonts.forEach(([name],k)=>font.add(new Option(name,k)))
+ custom.setAttribute('aria-label','第 '+i+' 排自定文字')
+ label.append(sel);fontLabel.append(font);group.append(label,fontLabel,custom);$('rows').append(group)
 }
 function config(){
  const frame={size:1}
  for(const i of rows){const key='row'+i,v=Number($(key).value);frame[key]=v;$('text'+i).hidden=v!==8
+ const font=$('font'+i);font.parentElement.hidden=!canStyle(v)
+ if(canStyle(v)&&Number(font.value))frame[key+'Font']=Number(font.value)
  if(v===8)frame[key+'Text']=$('text'+i).value.trim()}
+ $('hint').hidden=!rows.some(i=>frame['row'+i+'Font'])
  return {schema:1,id:$('uid').value,name:$('title').value.trim(),version:Number($('ver').value),description:'三排水印',baseId:-518,frame}
 }
 function escapeXml(s){return s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}
@@ -40,16 +69,19 @@ function render(){
  for(const i of [3,2,1]){
   const key='row'+i,v=f[key],label=v===8?f[key+'Text']:sample[v]
   if(!label)continue
+  const [,family,weight]=fonts[f[key+'Font']||0]
   let size=i===1?36:26
-  do{ctx.font=size+'px sans-serif';if(ctx.measureText(label).width<=740)break;size--}while(size>8)
+  for(;size>=8;size--){ctx.font=weight+' '+size+'px '+family;if(ctx.measureText(label).width<=740||size===8)break}
   ctx.fillStyle='white';ctx.textAlign='center';ctx.fillText(label,400,y)
-  svg='<text id="'+key+'" x="400" y="'+y+'" text-anchor="middle" fill="white" font-size="'+size+'">'+escapeXml(label)+'</text>'+svg;y-=56
+  svg='<text id="'+key+'" x="400" y="'+y+'" text-anchor="middle" fill="white" font-family="'+family+'" font-weight="'+weight+'" font-size="'+size+'">'+escapeXml(label)+'</text>'+svg;y-=56
  }
  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><metadata id="bird-template">'+escapeXml(JSON.stringify(data))+'</metadata><rect width="800" height="600" fill="#182531"/>'+svg+'</svg>'
 }
 function check(d){
- if(d?.schema!==1||d.baseId!==-518||!d.frame||d.frame.size!==1||typeof d.name!=='string'||!d.name.trim()||d.name.length>64||typeof d.id!=='string'||!/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$/.test(d.id)||!Number.isInteger(d.version)||d.version<1||d.version>2147483647||Object.keys(d.frame).some(k=>!/^(size|row[123](Text)?)$/.test(k)))throw Error('请使用 001 简版模板并检查编号、版本和名称。')
+ if(d?.schema!==1||d.baseId!==-518||!d.frame||d.frame.size!==1||typeof d.name!=='string'||!d.name.trim()||d.name.length>64||typeof d.id!=='string'||!/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$/.test(d.id)||!Number.isInteger(d.version)||d.version<1||d.version>2147483647||Object.keys(d.frame).some(k=>!/^(size|row[123](Text|Font)?)$/.test(k)))throw Error('请使用 001 简版模板并检查编号、版本和名称。')
  for(const k of rows){let v=d.frame['row'+k],t=d.frame['row'+k+'Text']??''
+ const font=d.frame['row'+k+'Font']
+ if(font!==undefined&&(!Number.isInteger(font)||!fonts[font]||!canStyle(v)))throw Error('请检查第 '+k+' 排的字体。只有文字可以设置字体。')
  if(!Number.isInteger(v)||v<0||v>=names.length||typeof t!=='string'||t.length>42||v===8&&!t.trim())throw Error('请检查第 '+k+' 排的内容。简版支持编号 0 至 14。')}
  if(!rows.some(i=>d.frame['row'+i]))throw Error('至少显示一排。')
 }
@@ -69,9 +101,10 @@ $('file').onchange=async e=>{
  if(doc)for(const i of rows){const key='row'+i;if(data.frame[key]===8&&doc.getElementById(key))data.frame[key+'Text']=doc.getElementById(key).textContent}
  check(data)
  $('uid').value=data.id;$('ver').value=data.version;$('title').value=data.name
- for(const i of rows){const k='row'+i;$(k).value=data.frame[k];$('text'+i).value=data.frame[k+'Text']||''}
- render();$('msg').textContent='已导入三排配置。SVG 只读取模板信息和自定文字。'
+ for(const i of rows){const k='row'+i;$(k).value=data.frame[k];$('font'+i).value=data.frame[k+'Font']||0;$('text'+i).value=data.frame[k+'Text']||''}
+ render();$('msg').textContent='已导入三排内容和字体。SVG 字体按模板信息恢复。'
  }catch(err){$('msg').textContent=err.message}
+ finally{e.target.value=''}
 }
 for(const ext of ['json','svg','png'])$(ext).onclick=()=>{
  if(!$('form').reportValidity())return
@@ -81,6 +114,7 @@ for(const ext of ['json','svg','png'])$(ext).onclick=()=>{
  if(ext==='png')art.toBlob(save)
  else save(new Blob([ext==='json'?JSON.stringify(data,null,2)+'\n':svg],{type:ext==='json'?'application/json':'image/svg+xml'}))
  }catch(err){$('msg').textContent=err.message}
+
 }
 render()
 </script></html>
