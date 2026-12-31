@@ -30,8 +30,8 @@
       "name": "某可"
     },
     {
-      "id": "original",
-      "name": "原创"
+      "id": "other",
+      "name": "其他"
     }
   ],
   "templates": [
@@ -1117,7 +1117,7 @@
     },
     {
       "id": "mark0",
-      "category": "original",
+      "category": "other",
       "name": "铭记这一刻",
       "description": "使用本机布局 · 时间、内容、地点",
       "version": 1,
@@ -1129,7 +1129,7 @@
     },
     {
       "id": "mark7",
-      "category": "original",
+      "category": "other",
       "name": "现场拍照",
       "description": "使用本机布局 · 时间、经纬度、地点、海拔",
       "version": 1,
@@ -1141,7 +1141,7 @@
     },
     {
       "id": "mark10",
-      "category": "original",
+      "category": "other",
       "name": "会议记录2",
       "description": "使用本机布局 · 时间、地点",
       "version": 1,
@@ -1153,7 +1153,7 @@
     },
     {
       "id": "mark11",
-      "category": "original",
+      "category": "other",
       "name": "工程记录2",
       "description": "使用本机布局 · 工程名称、施工部位、拍摄时间",
       "version": 1,
@@ -1165,7 +1165,7 @@
     },
     {
       "id": "mark14",
-      "category": "original",
+      "category": "other",
       "name": "记录 02",
       "description": "使用本机布局 · 大标题、小标题、时间、天气",
       "version": 1,
@@ -1177,7 +1177,7 @@
     },
     {
       "id": "mark16",
-      "category": "original",
+      "category": "other",
       "name": "品牌水印",
       "description": "使用本机布局 · 防盗图申明、时间、地点",
       "version": 1,
@@ -1189,7 +1189,7 @@
     },
     {
       "id": "mark21",
-      "category": "original",
+      "category": "other",
       "name": "打卡水印",
       "description": "使用本机布局 · 时间、地点",
       "version": 1,
@@ -1201,7 +1201,7 @@
     },
     {
       "id": "mark27",
-      "category": "original",
+      "category": "other",
       "name": "红色图钉水印",
       "description": "使用本机布局 · 时间、地点",
       "version": 1,
@@ -1213,7 +1213,7 @@
     },
     {
       "id": "mark29",
-      "category": "original",
+      "category": "other",
       "name": "经典时间地点",
       "description": "使用本机布局 · 时间、地点",
       "version": 1,
@@ -1225,7 +1225,7 @@
     },
     {
       "id": "mark32",
-      "category": "original",
+      "category": "other",
       "name": "市政环卫",
       "description": "使用本机布局 · 大标题、时间、地址、责任单位",
       "version": 1,
@@ -1237,7 +1237,7 @@
     },
     {
       "id": "mark33",
-      "category": "original",
+      "category": "other",
       "name": "旅行水印",
       "description": "使用本机布局 · 时间、地点",
       "version": 1,
@@ -1249,7 +1249,7 @@
     },
     {
       "id": "mark34",
-      "category": "original",
+      "category": "other",
       "name": "宝宝成长水印",
       "description": "使用本机布局 · 时间、文案",
       "version": 1,
@@ -1261,7 +1261,7 @@
     },
     {
       "id": "mark35",
-      "category": "original",
+      "category": "other",
       "name": "文档注释",
       "description": "使用本机布局 · 标题、时间、地点",
       "version": 1,
@@ -1273,7 +1273,7 @@
     },
     {
       "id": "mark36",
-      "category": "original",
+      "category": "other",
       "name": "美食日记",
       "description": "使用本机布局 · 标题、时间、地点",
       "version": 1,
@@ -1285,7 +1285,7 @@
     },
     {
       "id": "mark37",
-      "category": "original",
+      "category": "other",
       "name": "心情水印",
       "description": "使用本机布局 · 标题、时间、地点",
       "version": 1,
@@ -1297,7 +1297,7 @@
     },
     {
       "id": "mark38",
-      "category": "original",
+      "category": "other",
       "name": "可爱天气水印",
       "description": "使用本机布局 · 文案、时间",
       "version": 1,
@@ -1309,7 +1309,7 @@
     },
     {
       "id": "mark40",
-      "category": "original",
+      "category": "other",
       "name": "生日水印",
       "description": "使用本机布局 · 时间、位置、文案",
       "version": 1,
@@ -1321,7 +1321,7 @@
     },
     {
       "id": "mark45",
-      "category": "original",
+      "category": "other",
       "name": "现场拍照",
       "description": "使用本机布局 · 现场水印、主题、经纬度、地址",
       "version": 1,
@@ -1333,7 +1333,7 @@
     },
     {
       "id": "mark46",
-      "category": "original",
+      "category": "other",
       "name": "考勤打卡",
       "description": "使用本机布局 · 地点、时间、经纬度、备注",
       "version": 1,
@@ -1345,7 +1345,7 @@
     },
     {
       "id": "mark47",
-      "category": "original",
+      "category": "other",
       "name": "疫情防控",
       "description": "使用本机布局 · 时间、体温、天气、备注",
       "version": 1,
@@ -1357,7 +1357,7 @@
     },
     {
       "id": "mark49",
-      "category": "original",
+      "category": "other",
       "name": "不合格水印",
       "description": "使用本机布局 · 时间、地点",
       "version": 1,
@@ -1369,7 +1369,7 @@
     },
     {
       "id": "mark107",
-      "category": "original",
+      "category": "other",
       "name": "自定义水印",
       "description": "使用本机布局 · 时间、地点",
       "version": 1,
@@ -1381,7 +1381,7 @@
     },
     {
       "id": "mark108",
-      "category": "original",
+      "category": "other",
       "name": "现场拍照-品牌",
       "description": "使用本机布局 · 时间、地址、经纬度、备注",
       "version": 1,
@@ -1393,7 +1393,7 @@
     },
     {
       "id": "mark109",
-      "category": "original",
+      "category": "other",
       "name": "经纬度水印",
       "description": "使用本机布局 · 经纬度、位置、时间",
       "version": 1,
@@ -1405,7 +1405,7 @@
     },
     {
       "id": "mark110",
-      "category": "original",
+      "category": "other",
       "name": "工程水印",
       "description": "使用本机布局 · 工程名称、日期、施工区域、施工内容",
       "version": 1,
@@ -1417,7 +1417,7 @@
     },
     {
       "id": "mark115",
-      "category": "original",
+      "category": "other",
       "name": "工程记录",
       "description": "使用本机布局 · 工程名称、施工区域、施工内容、施工责任人",
       "version": 1,
@@ -1429,7 +1429,7 @@
     },
     {
       "id": "mark200",
-      "category": "original",
+      "category": "other",
       "name": "工程记录",
       "description": "使用本机布局 · 工程名称、施工区域、施工内容、拍摄时间",
       "version": 1,

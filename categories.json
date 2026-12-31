@@ -132,8 +132,8 @@
     ]
   },
   {
-    "id": "original",
-    "name": "原创",
+    "id": "other",
+    "name": "其他",
     "templates": [
       "mark0",
       "mark7",
