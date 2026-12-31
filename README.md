@@ -1,6 +1,6 @@
 # 大白鸟水印相机 · 水印模板库
 
-[新手教程与投稿规则](CONTRIBUTING.md) · [离线三排编辑器](editor.html) · [示例 JSON](examples/my-first-frame.json)
+[新手教程与投稿规则](CONTRIBUTING.md) · [001 离线编辑器 Beta 1](editor.html) · [示例 JSON](examples/my-first-frame.json)
 
 在应用中打开「在线模板」，选择分类并下载。旧版可将 GitHub 来源设为 `cybershenyi/dabainiao-templates`。
 

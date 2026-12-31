@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>大白鸟 · 001 三排水印</title>
+<title>大白鸟水印编辑器 Beta 1 · 001 三排水印</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182531;font:16px/1.55 system-ui,sans-serif}main{max-width:1020px;margin:auto;padding:28px}section{display:grid;grid-template-columns:1fr 1fr;gap:24px}article,aside{background:white;padding:22px;border-radius:20px}label{display:block;margin:14px 0 5px}input,select,button{font:inherit;color:inherit;border:1px solid #ccd3de;border-radius:10px;background:transparent;padding:9px;width:100%;margin-top:4px}button{background:#ffca05;color:#151d29;border:none;cursor:pointer;font-weight:600;padding:12px}button+button{background:#e6ebf1}canvas{width:100%;border-radius:14px}small,p{color:#536373}h1{margin:0}#msg{color:#a23618}input:invalid{border-color:#c73c35}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #358ad8} @media(max-width:700px){section{display:flex;flex-direction:column}main{padding:14px}article,aside{padding:14px}}@media(prefers-color-scheme:dark){body{background:#1b1c20;color:#f8fafb}article,aside,option{background:#272a30}small,p{color:#c3c8d1}#msg{color:#ffb6a9}button+button{background:#414854;color:white}}
 article,aside,form,#rows>div{min-width:0}#hint:not([hidden]){display:block;margin-bottom:12px}#rows>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;padding:10px 0;border-top:1px solid #8996a844}
@@ -12,12 +12,15 @@ article,aside,form,#rows>div{min-width:0}#hint:not([hidden]){display:block;margi
 select:hover,input:hover{border-color:#8092a6}button:hover{filter:brightness(.96)}
 @media(max-width:700px){aside{position:static}#rows>div{gap:0 8px}#rows select{font-size:14px}}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark}input,select{border-color:#697487}}
+h1{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:clamp(22px,5vw,32px)}
+.beta{padding:4px 10px;border-radius:8px;background:#fff0b5;color:#6a4900;font:700 14px/1.4 system-ui,sans-serif;white-space:nowrap}
+@media(prefers-color-scheme:dark){.beta{background:#453917;color:#ffda58}}
 </style>
-<main><h1>001 · 三排水印</h1><p>每排可单独设置内容和字体。动态字段使用示例值，成片由手机填入。文件只在本机处理。</p>
+<main><h1>001 · 三排水印 <span class="beta">Beta 1</span></h1><p>每排可单独设置内容和字体。动态字段使用示例值，成片由手机填入。文件只在本机处理。</p>
 <section><article><form id="form">
 <label>模板 ID<input id="uid" pattern="[a-zA-Z0-9][a-zA-Z0-9_\-]{0,63}" value="my-first-frame" required maxlength="64"></label>
 <label>显示名称<input id="title" value="漫游手记" required maxlength="64"></label>
-<label>版本号<input id="ver" type="number" min="1" max="2147483647" value="1" required></label>
+<label>模板版本号<input id="ver" type="number" min="1" max="2147483647" value="1" required></label>
 <div id="rows"></div><label>导入本编辑器的 JSON 或 SVG<input id="file" type="file" accept=".json,.svg"></label></form><div id="msg" role="status"></div></article>
 <aside><canvas width="800" height="600" id="art" aria-label="水印预览"></canvas><p>品牌标志用文字占位。电脑缺少指定字体时会用相近字体预览，手机按模板设置排版。</p>
 <small id="hint" hidden>自选字体需要支持分排字体的新版相机。旧版请将字体设回「模板默认」。</small><button id="json">下载模板 JSON</button><button id="png">下载预览 PNG</button><button id="svg">下载可编辑 SVG</button>

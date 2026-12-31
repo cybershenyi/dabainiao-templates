@@ -8,7 +8,7 @@
 
 ## 零基础练习
 
-1. [下载编辑器](https://raw.githubusercontent.com/cybershenyi/dabainiao-templates/main/editor.html) 到电脑，保存为 editor.html，用浏览器打开。也可以从仓库下载 ZIP 并解压后双击。编辑器离线工作。
+1. [下载 001 离线编辑器 Beta 1](https://raw.githubusercontent.com/cybershenyi/dabainiao-templates/main/editor.html) 到电脑，保存为 editor.html，用浏览器打开。也可以从仓库下载 ZIP 并解压后双击。编辑器离线工作。页面顶部的 Beta 1 是编辑器版本，表单中的「模板版本号」由作者维护。
 2. 把模板 ID 改为自己的英文短名，例如 river-notes。给它起中文名，第一版填 1。
 3. 第一排选「自定文字」并输入「漫游手记」。第二排选「镜头参数」，第三排选「时间和地点」。如果不想显示镜头，第二排选「隐藏」。不要把真实家庭地址或照片放进投稿。
 4. 在每排右侧的「字体」里试试第一排选「人文宋 75」、第二排选「等宽数字」、第三排保留「模板默认」。隐藏行和品牌标志不显示字体菜单。换回「模板默认」就能恢复原排版。
