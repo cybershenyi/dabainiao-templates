@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark3",
+  "name": "物业管理",
+  "version": 1,
+  "description": "使用本机布局 · 标题、工作内容、工作区域、地点",
+  "baseId": 3,
+  "native": true
+}

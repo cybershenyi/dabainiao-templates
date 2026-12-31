@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark50",
+  "name": "品质巡检",
+  "version": 1,
+  "description": "使用本机布局 · 小标题、主题、内容、时间",
+  "baseId": 50,
+  "native": true
+}

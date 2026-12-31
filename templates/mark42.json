@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark42",
+  "name": "铭记这一刻",
+  "version": 1,
+  "description": "使用本机布局 · 时间、内容、地点",
+  "baseId": 42,
+  "native": true
+}

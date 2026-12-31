@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark32",
+  "name": "市政环卫",
+  "version": 1,
+  "description": "使用本机布局 · 大标题、时间、地址、责任单位",
+  "baseId": 32,
+  "native": true
+}

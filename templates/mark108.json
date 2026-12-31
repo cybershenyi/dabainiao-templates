@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark108",
+  "name": "现场拍照-品牌",
+  "version": 1,
+  "description": "使用本机布局 · 时间、地址、经纬度、备注",
+  "baseId": 108,
+  "native": true
+}

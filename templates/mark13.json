@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark13",
+  "name": "秒表水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、自定义文字、地点",
+  "baseId": 13,
+  "native": true
+}

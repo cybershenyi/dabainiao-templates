@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark41",
+  "name": "经纬度水印",
+  "version": 1,
+  "description": "使用本机布局 · 经纬度、位置、时间",
+  "baseId": 41,
+  "native": true
+}

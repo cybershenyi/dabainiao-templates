@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark105",
+  "name": "工程水印",
+  "version": 1,
+  "description": "使用本机布局 · 大标题、时间、地址、经纬度",
+  "baseId": 105,
+  "native": true
+}

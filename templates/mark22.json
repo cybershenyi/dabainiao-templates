@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark22",
+  "name": "备注水印",
+  "version": 1,
+  "description": "使用本机布局 · 备注、时间、地点",
+  "baseId": 22,
+  "native": true
+}

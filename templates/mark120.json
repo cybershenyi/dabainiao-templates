@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark120",
+  "name": "车辆记录",
+  "version": 1,
+  "description": "使用本机布局 · 车牌号、车牌颜色、时间、地点",
+  "baseId": 120,
+  "native": true
+}

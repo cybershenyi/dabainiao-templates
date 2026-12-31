@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "frame509",
+  "name": "电子时钟",
+  "description": "电子时钟配一行可编辑的短句",
+  "version": 1,
+  "baseId": -509,
+  "frame": {
+    "size": 1,
+    "location": 2,
+    "time": true,
+    "badge": true,
+    "text": "铭记这一刻--水印相机"
+  }
+}

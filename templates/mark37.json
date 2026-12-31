@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark37",
+  "name": "心情水印",
+  "version": 1,
+  "description": "使用本机布局 · 标题、时间、地点",
+  "baseId": 37,
+  "native": true
+}

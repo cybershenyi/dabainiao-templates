@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark110",
+  "name": "工程水印",
+  "version": 1,
+  "description": "使用本机布局 · 工程名称、日期、施工区域、施工内容",
+  "baseId": 110,
+  "native": true
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark201",
+  "name": "物业水印",
+  "version": 1,
+  "description": "使用本机布局 · 大标题、天气、描述、地点",
+  "baseId": 201,
+  "native": true
+}

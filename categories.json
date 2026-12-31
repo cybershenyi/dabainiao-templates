@@ -1,0 +1,167 @@
+[
+  {
+    "id": "mi",
+    "name": "某米",
+    "templates": [
+      "frame501",
+      "frame502",
+      "frame503",
+      "frame504",
+      "frame505",
+      "frame506",
+      "frame507"
+    ]
+  },
+  {
+    "id": "black",
+    "name": "黑厂",
+    "templates": [
+      "frame518",
+      "frame514",
+      "frame515",
+      "frame516",
+      "frame517"
+    ]
+  },
+  {
+    "id": "film",
+    "name": "胶片",
+    "templates": [
+      "frame513",
+      "lucy400"
+    ]
+  },
+  {
+    "id": "tx",
+    "name": "某讯",
+    "templates": [
+      "frame508",
+      "frame509",
+      "frame510",
+      "frame511",
+      "mark1",
+      "mark2",
+      "mark3",
+      "mark4",
+      "mark5",
+      "mark6",
+      "mark39",
+      "mark41"
+    ]
+  },
+  {
+    "id": "dao",
+    "name": "某道",
+    "templates": [
+      "frame512",
+      "mark31",
+      "mark48",
+      "mark52",
+      "mark105",
+      "mark106"
+    ]
+  },
+  {
+    "id": "day",
+    "name": "某日",
+    "templates": [
+      "mark111",
+      "mark118",
+      "mark9",
+      "mark12",
+      "mark13",
+      "mark17",
+      "mark18",
+      "mark19",
+      "mark20",
+      "mark22",
+      "mark26",
+      "mark28",
+      "mark42",
+      "mark43",
+      "mark44",
+      "mark50",
+      "mark51",
+      "mark100",
+      "mark101",
+      "mark102",
+      "mark119",
+      "mark120",
+      "mark201",
+      "mark202",
+      "mark6101",
+      "mark6102",
+      "mark6103",
+      "mark6105",
+      "mark6108",
+      "mark6110",
+      "mark6112",
+      "mark6114",
+      "mark6120",
+      "mark6121",
+      "mark6124",
+      "mark6126",
+      "mark6127",
+      "mark6129",
+      "mark6134",
+      "mark6135",
+      "mark6136",
+      "mark6140",
+      "mark6143",
+      "mark6144",
+      "mark6145",
+      "mark6146",
+      "mark6147",
+      "mark6150",
+      "mark6151",
+      "mark6155",
+      "mark6156",
+      "mark6158",
+      "mark8",
+      "mark15"
+    ]
+  },
+  {
+    "id": "mark",
+    "name": "某可",
+    "templates": [
+      "mark53",
+      "mark103",
+      "mark104",
+      "mark113"
+    ]
+  },
+  {
+    "id": "original",
+    "name": "原创",
+    "templates": [
+      "mark0",
+      "mark7",
+      "mark10",
+      "mark11",
+      "mark14",
+      "mark16",
+      "mark21",
+      "mark27",
+      "mark29",
+      "mark32",
+      "mark33",
+      "mark34",
+      "mark35",
+      "mark36",
+      "mark37",
+      "mark38",
+      "mark40",
+      "mark45",
+      "mark46",
+      "mark47",
+      "mark49",
+      "mark107",
+      "mark108",
+      "mark109",
+      "mark110",
+      "mark115",
+      "mark200"
+    ]
+  }
+]

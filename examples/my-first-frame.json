@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "my-first-frame",
+  "name": "漫游手记",
+  "version": 1,
+  "description": "三排水印",
+  "baseId": -518,
+  "frame": {
+    "size": 1,
+    "row1": 8,
+    "row1Text": "漫游手记",
+    "row2": 2,
+    "row3": 3
+  }
+}

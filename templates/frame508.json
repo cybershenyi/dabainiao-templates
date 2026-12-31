@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "frame508",
+  "name": "经典时间地点",
+  "description": "大号时间搭配日期和地点，适合日常记录",
+  "version": 1,
+  "baseId": -508,
+  "frame": {
+    "size": 1,
+    "location": 2,
+    "time": true,
+    "badge": true
+  }
+}

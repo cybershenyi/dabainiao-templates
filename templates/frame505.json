@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "frame505",
+  "name": "徕卡经典",
+  "description": "徕卡红标居中，机型与参数依次排在下方",
+  "version": 1,
+  "baseId": -505,
+  "frame": {
+    "size": 1,
+    "location": 1,
+    "vertical": 2,
+    "horizontal": 1,
+    "time": true,
+    "model": true,
+    "lens": true,
+    "lineSpacing": 100
+  }
+}

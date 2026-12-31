@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark44",
+  "name": "环卫水印",
+  "version": 1,
+  "description": "使用本机布局 · 大标题、天气、地点",
+  "baseId": 44,
+  "native": true
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6144",
+  "name": "国家电网水印",
+  "version": 1,
+  "description": "使用本机布局 · 工程名称、施工单位、时间、地点",
+  "baseId": 6144,
+  "native": true
+}

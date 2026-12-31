@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6120",
+  "name": "工程水印",
+  "version": 1,
+  "description": "使用本机布局 · 工程名称、拍摄时间、天气、地点",
+  "baseId": 6120,
+  "native": true
+}

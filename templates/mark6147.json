@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6147",
+  "name": "电子时钟水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、自定义文字、地点",
+  "baseId": 6147,
+  "native": true
+}

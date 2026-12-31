@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "frame511",
+  "name": "现场拍照",
+  "description": "中央标注现场拍照，角落记录时间、天气和位置",
+  "version": 1,
+  "baseId": -511,
+  "frame": {
+    "size": 1,
+    "location": 3,
+    "time": true,
+    "badge": true,
+    "center": true,
+    "weatherOn": true,
+    "altitudeOn": true,
+    "text": "现场拍照"
+  }
+}

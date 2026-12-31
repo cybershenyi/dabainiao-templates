@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark1",
+  "name": "考勤打卡",
+  "version": 1,
+  "description": "使用本机布局 · 时间、地点、备注",
+  "baseId": 1,
+  "native": true
+}

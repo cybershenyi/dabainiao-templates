@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark202",
+  "name": "今日打卡(新)",
+  "version": 1,
+  "description": "使用本机布局 · 打卡标签、地点、时间、天气",
+  "baseId": 202,
+  "native": true
+}

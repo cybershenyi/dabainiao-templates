@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6143",
+  "name": "执勤水印",
+  "version": 1,
+  "description": "使用本机布局 · 拍摄时间、大标题、小标题、地点",
+  "baseId": 6143,
+  "native": true
+}

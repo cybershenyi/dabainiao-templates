@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6112",
+  "name": "宝宝出生天数",
+  "version": 1,
+  "description": "使用本机布局 · 时间、宝宝昵称、出生日期",
+  "baseId": 6112,
+  "native": true
+}

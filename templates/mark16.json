@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark16",
+  "name": "品牌水印",
+  "version": 1,
+  "description": "使用本机布局 · 防盗图申明、时间、地点",
+  "baseId": 16,
+  "native": true
+}

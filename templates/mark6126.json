@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6126",
+  "name": "每日心情水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、心情",
+  "baseId": 6126,
+  "native": true
+}

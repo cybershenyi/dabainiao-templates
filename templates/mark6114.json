@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6114",
+  "name": "自定义标题",
+  "version": 1,
+  "description": "使用本机布局 · 标题、时间、地点",
+  "baseId": 6114,
+  "native": true
+}

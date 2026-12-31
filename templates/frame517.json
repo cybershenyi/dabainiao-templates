@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "frame517",
+  "name": "哈苏橙点",
+  "description": "机型与橙点时间地点分栏显示",
+  "version": 1,
+  "baseId": -517,
+  "frame": {
+    "time": true,
+    "location": 2,
+    "lens": false,
+    "badge": true
+  }
+}

@@ -1,0 +1,721 @@
+{
+  "mark111": {
+    "color": true,
+    "switches": [
+      "备注",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark118": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark0": {
+    "color": false,
+    "switches": []
+  },
+  "mark1": {
+    "color": false,
+    "switches": [
+      "备注",
+      "天气",
+      "经纬度"
+    ]
+  },
+  "mark2": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark3": {
+    "color": false,
+    "switches": [
+      "备注"
+    ]
+  },
+  "mark4": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "时间"
+    ]
+  },
+  "mark5": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注"
+    ]
+  },
+  "mark6": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark7": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark9": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark10": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注"
+    ]
+  },
+  "mark11": {
+    "color": false,
+    "switches": [
+      "经纬度"
+    ]
+  },
+  "mark12": {
+    "color": false,
+    "switches": [
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark13": {
+    "color": false,
+    "switches": []
+  },
+  "mark14": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "经纬度"
+    ]
+  },
+  "mark16": {
+    "color": false,
+    "switches": [
+      "天气",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark17": {
+    "color": false,
+    "switches": []
+  },
+  "mark18": {
+    "color": false,
+    "switches": []
+  },
+  "mark19": {
+    "color": false,
+    "switches": []
+  },
+  "mark20": {
+    "color": false,
+    "switches": []
+  },
+  "mark21": {
+    "color": false,
+    "switches": []
+  },
+  "mark22": {
+    "color": false,
+    "switches": []
+  },
+  "mark26": {
+    "color": false,
+    "switches": []
+  },
+  "mark27": {
+    "color": false,
+    "switches": []
+  },
+  "mark28": {
+    "color": true,
+    "switches": [
+      "地点",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark29": {
+    "color": false,
+    "switches": []
+  },
+  "mark31": {
+    "color": false,
+    "switches": [
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark32": {
+    "color": false,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark33": {
+    "color": false,
+    "switches": []
+  },
+  "mark34": {
+    "color": false,
+    "switches": []
+  },
+  "mark35": {
+    "color": false,
+    "switches": []
+  },
+  "mark36": {
+    "color": false,
+    "switches": []
+  },
+  "mark37": {
+    "color": false,
+    "switches": []
+  },
+  "mark38": {
+    "color": false,
+    "switches": []
+  },
+  "mark39": {
+    "color": false,
+    "switches": []
+  },
+  "mark40": {
+    "color": false,
+    "switches": []
+  },
+  "mark41": {
+    "color": false,
+    "switches": []
+  },
+  "mark42": {
+    "color": false,
+    "switches": []
+  },
+  "mark43": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注"
+    ]
+  },
+  "mark44": {
+    "color": false,
+    "switches": [
+      "地点"
+    ]
+  },
+  "mark45": {
+    "color": false,
+    "switches": [
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark46": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark47": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间"
+    ]
+  },
+  "mark48": {
+    "color": false,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark49": {
+    "color": true,
+    "switches": [
+      "地点",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark50": {
+    "color": false,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark51": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark52": {
+    "color": false,
+    "switches": [
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark53": {
+    "color": false,
+    "switches": [
+      "天气"
+    ]
+  },
+  "mark100": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark101": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注"
+    ]
+  },
+  "mark102": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark103": {
+    "color": true,
+    "switches": [
+      "备注",
+      "天气",
+      "日期"
+    ]
+  },
+  "mark104": {
+    "color": true,
+    "switches": [
+      "备注",
+      "天气",
+      "经纬度"
+    ]
+  },
+  "mark105": {
+    "color": false,
+    "switches": [
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark106": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark107": {
+    "color": false,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark108": {
+    "color": false,
+    "switches": [
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark109": {
+    "color": false,
+    "switches": []
+  },
+  "mark110": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "日期",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark113": {
+    "color": false,
+    "switches": [
+      "地点",
+      "天气"
+    ]
+  },
+  "mark115": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark119": {
+    "color": true,
+    "switches": [
+      "备注",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark120": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark200": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "海拔",
+      "经纬度"
+    ]
+  },
+  "mark201": {
+    "color": false,
+    "switches": [
+      "地点",
+      "备注"
+    ]
+  },
+  "mark202": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark6101": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6102": {
+    "color": true,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark6103": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6105": {
+    "color": true,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark6108": {
+    "color": true,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark6110": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark6112": {
+    "color": true,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark6114": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6120": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "经纬度"
+    ]
+  },
+  "mark6121": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "经纬度"
+    ]
+  },
+  "mark6124": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6126": {
+    "color": true,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark6127": {
+    "color": true,
+    "switches": [
+      "地点"
+    ]
+  },
+  "mark6129": {
+    "color": true,
+    "switches": [
+      "地点",
+      "天气",
+      "时间"
+    ]
+  },
+  "mark6134": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark6135": {
+    "color": true,
+    "switches": [
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark6136": {
+    "color": true,
+    "switches": [
+      "时间"
+    ]
+  },
+  "mark6140": {
+    "color": true,
+    "switches": [
+      "地点",
+      "天气",
+      "时间"
+    ]
+  },
+  "mark6143": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "经纬度"
+    ]
+  },
+  "mark6144": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6145": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "时间"
+    ]
+  },
+  "mark6146": {
+    "color": true,
+    "switches": [
+      "地点",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark6147": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6150": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6151": {
+    "color": true,
+    "switches": [
+      "地点",
+      "时间"
+    ]
+  },
+  "mark6155": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间"
+    ]
+  },
+  "mark6156": {
+    "color": true,
+    "switches": [
+      "地点",
+      "天气",
+      "时间"
+    ]
+  },
+  "mark6158": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark8": {
+    "color": true,
+    "switches": [
+      "地点",
+      "备注",
+      "天气",
+      "时间",
+      "经纬度"
+    ]
+  },
+  "mark15": {
+    "color": true,
+    "switches": [
+      "备注",
+      "海拔",
+      "经纬度"
+    ]
+  }
+}

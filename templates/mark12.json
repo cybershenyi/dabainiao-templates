@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark12",
+  "name": "现场拍照水印",
+  "version": 1,
+  "description": "使用本机布局 · 现场拍照水印、经纬度、坐标、地址",
+  "baseId": 12,
+  "native": true
+}

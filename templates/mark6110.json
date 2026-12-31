@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6110",
+  "name": "自定义水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、地点、经纬度",
+  "baseId": 6110,
+  "native": true
+}

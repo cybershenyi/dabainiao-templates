@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark43",
+  "name": "物业管理",
+  "version": 1,
+  "description": "使用本机布局 · 标题、品牌声明、时间、天气",
+  "baseId": 43,
+  "native": true
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6121",
+  "name": "考勤打卡",
+  "version": 1,
+  "description": "使用本机布局 · 拍摄时间、地点、拍摄日期",
+  "baseId": 6121,
+  "native": true
+}

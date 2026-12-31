@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark49",
+  "name": "不合格水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、地点",
+  "baseId": 49,
+  "native": true
+}

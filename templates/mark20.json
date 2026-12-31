@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark20",
+  "name": "时间定位水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、地点",
+  "baseId": 20,
+  "native": true
+}

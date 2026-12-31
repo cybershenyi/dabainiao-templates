@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark47",
+  "name": "疫情防控",
+  "version": 1,
+  "description": "使用本机布局 · 时间、体温、天气、备注",
+  "baseId": 47,
+  "native": true
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6124",
+  "name": "大时刻水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、地点",
+  "baseId": 6124,
+  "native": true
+}

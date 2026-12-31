@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark18",
+  "name": "纯时间水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间",
+  "baseId": 18,
+  "native": true
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6136",
+  "name": "日历水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间",
+  "baseId": 6136,
+  "native": true
+}

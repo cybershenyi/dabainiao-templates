@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6158",
+  "name": "餐饮水印",
+  "version": 1,
+  "description": "使用本机布局 · 时间、标题、地点",
+  "baseId": 6158,
+  "native": true
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark200",
+  "name": "工程记录",
+  "version": 1,
+  "description": "使用本机布局 · 工程名称、施工区域、施工内容、拍摄时间",
+  "baseId": 200,
+  "native": true
+}

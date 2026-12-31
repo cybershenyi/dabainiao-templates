@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "frame504",
+  "name": "胶片黑框",
+  "description": "黑色胶片边框，上方标坐标，下方排拍摄参数",
+  "version": 1,
+  "baseId": -504,
+  "frame": {
+    "location": 1,
+    "time": true,
+    "model": true,
+    "lens": true,
+    "accent": "#CE9238"
+  }
+}

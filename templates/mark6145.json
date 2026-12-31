@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6145",
+  "name": "疫情防控水印",
+  "version": 1,
+  "description": "使用本机布局 · 工作内容、时间、地点",
+  "baseId": 6145,
+  "native": true
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6150",
+  "name": "民情日记水印",
+  "version": 1,
+  "description": "使用本机布局 · 主题、时间、地点",
+  "baseId": 6150,
+  "native": true
+}
