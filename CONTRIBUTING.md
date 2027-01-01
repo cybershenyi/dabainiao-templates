@@ -34,7 +34,7 @@ Figme 和 FigCraft 用户可以复制一个独立画板，保留三个独立的�
 - **其他画框** 复制 templates 里最接近的 frame 文件。size 的 0、1、2 分别是小、中、大。只有部分画框能改主题色或行距，允许值见 index.py 的 frame_option。
 - **本机布局** 保持 native 为 true。按 baseId 查 capabilities.json 对应的 mark 编号。color 为 true 才能加 accent，例如 "#FECA04"。switches 列出的字段可用布尔值覆盖，例如 mark111 可加 `"switches": {"海拔": false}`。没写的字段沿用本机设置。Lucy400 只提供选择入口。
 - **1.0.2 新增本机布局**　[高亮水印](templates/mark6104.json)、[工程水印-无遮挡](templates/mark6106.json)、[自动识别车牌号](templates/mark6152.json)、[自动识别人数](templates/mark6154.json)、[自动数钢筋](templates/mark6157.json)、[奋斗水印](templates/mark6107.json) 的能力表标记为 `baseOnly`。这些模板只选用内置布局，JSON 不填写 `accent` 或 `switches`，即使空对象也应省略。请勿把识别结果、个人信息或定位数据写入模板或预览。
-- **分类与用途**　模板在 [categories.json](categories.json) 的一个主分类中登记一次，数组顺序决定目录的默认顺序。其他分类可以通过 `also` 引用同一 ID。[filters.json](filters.json) 只为已上架条目设置用途或显示名称。更新顺序或分类时同步核对 README 中的数量和链接。
+- **分类与用途**　模板在 [categories.json](categories.json) 的一个来源分类中登记一次，数组顺序决定目录的默认顺序。请勿使用 `also` 重复上架。[filters.json](filters.json) 只为已上架条目设置用途或显示名称。更新顺序或分类时，请递增 [index.py](index.py) 的 `CATEGORY_REVISION` 以便客户端识别旧缓存，并核对 README 中的数量和链接。
 - **全新布局** 若需要新字体、任意位置、新的数据源或渲染方式，先用 Issue 附示意图和需求。需要客户端增加支持后才能发布为可用模板。
 
 ## 提交到模板库

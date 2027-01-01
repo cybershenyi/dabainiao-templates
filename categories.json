@@ -37,29 +37,36 @@
     "name": "某讯",
     "templates": [
       "frame508",
+      "mark29",
       "frame509",
+      "mark0",
       "mark1",
       "frame510",
+      "mark2",
       "mark3",
       "mark4",
       "mark5",
       "mark6",
-      "frame511"
+      "frame511",
+      "mark7",
+      "mark109",
+      "mark39"
     ]
   },
   {
     "id": "dao",
     "name": "某道",
     "templates": [
-      "mark31",
-      "mark45",
-      "mark46",
-      "frame512",
-      "mark47",
-      "mark48",
       "mark52",
+      "mark106",
+      "mark47",
+      "mark46",
+      "mark45",
       "mark105",
-      "mark106"
+      "mark31",
+      "mark48",
+      "mark32",
+      "frame512"
     ]
   },
   {
@@ -109,39 +116,26 @@
       "mark103",
       "mark110",
       "mark27",
-      "mark2",
       "mark11",
       "mark104",
       "mark53",
       "mark113"
-    ],
-    "also": [
-      "mark106",
-      "mark9",
-      "mark6144",
-      "mark6147"
     ]
   },
   {
     "id": "other",
     "name": "其他",
     "templates": [
-      "mark0",
-      "mark7",
       "mark10",
-      "mark29",
-      "mark32",
       "mark33",
       "mark34",
       "mark35",
       "mark36",
       "mark37",
       "mark38",
-      "mark39",
       "mark40",
       "mark49",
       "mark107",
-      "mark109",
       "mark115"
     ]
   }

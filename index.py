@@ -8,6 +8,8 @@ import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+# A classification change need not bump any template's content version.
+CATEGORY_REVISION = 2
 # Keep old JSON and PNG paths available for cached and installed templates.
 # 1.0.2 omits older day layouts and mark16/mark21 lack native views.
 ARCHIVED = {
@@ -130,25 +132,20 @@ def valid_png(png):
 
 def main():
     filters=json.loads((ROOT / 'filters.json').read_text(encoding='utf-8'))
-    categories, assignments, extra = [], {}, {}
+    categories, assignments = [], {}
     for item in json.loads((ROOT / "categories.json").read_text(encoding="utf-8")):
         cid = item["id"]
         if (not re.fullmatch("[a-z0-9_-]{1,40}", cid) or not text(item["name"], 18)
                 or not item["name"] or any(c["id"] == cid or c["name"] == item["name"] for c in categories)):
             raise ValueError("Invalid category " + cid)
         categories.append(dict(id=cid, name=item["name"]))
-        for uid in item.get("also", []):
-            if cid in extra.setdefault(uid, []):
-                raise ValueError("Duplicate secondary category " + uid)
-            extra[uid].append(cid)
+        if "also" in item:
+            raise ValueError("Only one source category per template: " + cid)
         for uid in item["templates"]:
             if uid in assignments or uid in EXCLUDED:
                 raise ValueError("Duplicate or retired template " + uid)
             assignments[uid] = cid
     if set(filters)-set(assignments): raise ValueError("Unknown filter template")
-    for uid, groups in extra.items():
-        if uid not in assignments or assignments[uid] in groups:
-            raise ValueError("Invalid secondary category " + uid)
     result, ids, legacy = [], set(), []
     paths = sorted((ROOT / 'templates').glob('*.json'))
     if not 1 <= len(paths) <= 512:
@@ -176,7 +173,6 @@ def main():
             if 'displayName' in entry:
                 if not text(entry['displayName'],32) or not entry['displayName']: raise ValueError(uid)
                 row['displayName']=entry['displayName']
-        if uid in extra: row["also"] = extra[uid]
         if 'frame' in item or item.get('baseId')==-400: row['kind']='frame'
         elif item.get('native'): row['kind']='native'
         row.update(template='templates/' + path.name, thumbnail='previews/' + img.name,
@@ -188,7 +184,8 @@ def main():
     if set(assignments) != {row['id'] for row in result}:
         raise ValueError("Missing template")
     result.sort(key=lambda r: list(assignments).index(r["id"]))
-    raw = (json.dumps({'schema': 1, 'grouping': 1, 'categories': categories, 'templates': result}, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+    raw = (json.dumps({'schema': 1, 'grouping': 1, 'categoryRevision': CATEGORY_REVISION,
+                       'categories': categories, 'templates': result}, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
     if len(raw) > 512 * 1024:
         raise ValueError('Index too large')
     legacy.sort(key=lambda r: list(assignments).index(r['id']))

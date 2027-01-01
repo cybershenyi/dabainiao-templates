@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "grouping": 1,
+  "categoryRevision": 2,
   "categories": [
     {
       "id": "mi",
@@ -229,6 +230,18 @@
       "thumbnailSha256": "7fb833126f1a977aaf3ac0563115739a8260f8d1443811f1198e98d024190f64"
     },
     {
+      "id": "mark29",
+      "category": "tx",
+      "name": "经典时间地点",
+      "description": "使用本机布局 · 时间、地点",
+      "version": 2,
+      "kind": "native",
+      "template": "templates/mark29.json",
+      "thumbnail": "previews/mark29.png",
+      "sha256": "0895baca2de2aac29f342edadf2cec45734b558decda588c42516ee79607520e",
+      "thumbnailSha256": "2f9e91d9d0b8156a45ea2e49ee560ceba149136ee1bf408bc1d5b618e135a057"
+    },
+    {
       "id": "frame509",
       "category": "tx",
       "name": "电子时钟",
@@ -239,6 +252,18 @@
       "thumbnail": "previews/frame509.png",
       "sha256": "5259e47854920987ff3af6ea7172a806c2f0c53b17164adee168ca0d3e80bfa4",
       "thumbnailSha256": "df7b986640f40ffd498fc1bb89b933eac1e52da48c430cff00006c0d0870da49"
+    },
+    {
+      "id": "mark0",
+      "category": "tx",
+      "name": "铭记这一刻",
+      "description": "使用本机布局 · 时间、内容、地点",
+      "version": 2,
+      "kind": "native",
+      "template": "templates/mark0.json",
+      "thumbnail": "previews/mark0.png",
+      "sha256": "84212145a9b8d81834d886567cf9a40377f11703a1b48a7b1d25119c80d88373",
+      "thumbnailSha256": "9caed44ad047c10e241644c284f8a9e75001a9f578528684f93b4ce266e6f149"
     },
     {
       "id": "mark1",
@@ -264,6 +289,19 @@
       "thumbnail": "previews/frame510.png",
       "sha256": "c6e595d727cf7358ddc1f3b56046b648201d807486198764df6c47f92c81d314",
       "thumbnailSha256": "17833352e76785558361f181ec882c60859b55a10bcbfb669e89ea76fa89147c"
+    },
+    {
+      "id": "mark2",
+      "category": "tx",
+      "name": "工程记录",
+      "description": "使用本机布局 · 项目名称、施工区域、施工内容、施工负责人",
+      "version": 2,
+      "purpose": "工程记录",
+      "kind": "native",
+      "template": "templates/mark2.json",
+      "thumbnail": "previews/mark2.png",
+      "sha256": "17205b086f87e8ced1436b51d8f93e1a6dfe45004bf0387a861227550a7980b1",
+      "thumbnailSha256": "2b16c0f20de629f610c8113457edf263e5cb4503b2cd3bd40f3df373e14b4094"
     },
     {
       "id": "mark3",
@@ -328,29 +366,77 @@
       "thumbnailSha256": "9b67ec0b39bbf7f0c74e6a68aeba3453db4d3c1ff59e2320388be09d70440003"
     },
     {
-      "id": "mark31",
-      "category": "dao",
-      "name": "工程记录",
-      "description": "使用本机布局 · 大标题、时间、地址、经纬度",
+      "id": "mark7",
+      "category": "tx",
+      "name": "现场拍照",
+      "description": "使用本机布局 · 时间、经纬度、地点、海拔",
       "version": 2,
       "kind": "native",
-      "template": "templates/mark31.json",
-      "thumbnail": "previews/mark31.png",
-      "sha256": "0ec2b0fe24e783f89a10ddfaa80ad64331c87c3eccf349dc2a493bcc71525837",
-      "thumbnailSha256": "208c97d164883e9626a1b4ba4cac75976e53bb4ff5996ac37d0905f73937e1c9"
+      "template": "templates/mark7.json",
+      "thumbnail": "previews/mark7.png",
+      "sha256": "b13c8fd8d927504330a13a4348e54fd37768c18a4920629e0298712586ac3a8f",
+      "thumbnailSha256": "0c1595a14c36f030a30acaadd2a56b8f74291897cba2926bd67197e3d38f239d"
     },
     {
-      "id": "mark45",
-      "category": "dao",
-      "name": "通用水印",
-      "description": "使用本机布局 · 现场水印、主题、经纬度、地址",
+      "id": "mark109",
+      "category": "tx",
+      "name": "经纬度水印",
+      "description": "使用本机布局 · 经纬度、位置、时间",
       "version": 2,
-      "purpose": "工程记录",
       "kind": "native",
-      "template": "templates/mark45.json",
-      "thumbnail": "previews/mark45.png",
-      "sha256": "a3ef49a2d20529eada4ce94e2b80f755a9dff020fc128965f71c778e0f2745c6",
-      "thumbnailSha256": "f265dc8984aa95204dfe7de7419b25d5d54089b1e02495d0c2199ef131c6cb64"
+      "template": "templates/mark109.json",
+      "thumbnail": "previews/mark109.png",
+      "sha256": "a8ac6abae90624f9e04d68c9b06b1ec0125bd24f2bb60fa4ccb03138d21827ab",
+      "thumbnailSha256": "e96fee8247ccdad02e45a8ddf26dbf362d44098ba92ebdb7acde9d292fe71d45"
+    },
+    {
+      "id": "mark39",
+      "category": "tx",
+      "name": "纪念日水印",
+      "description": "使用本机布局 · 事件、位置、事件时间、时间",
+      "version": 2,
+      "kind": "native",
+      "template": "templates/mark39.json",
+      "thumbnail": "previews/mark39.png",
+      "sha256": "cc5df26b3a9ebf34e8e5fe609a2fc3ac34f021e96d9800bdf12e86d567168886",
+      "thumbnailSha256": "d76a3c1c8713098c9286e8a14ffc370af49667640393cd87b6b55981cf43487c"
+    },
+    {
+      "id": "mark52",
+      "category": "dao",
+      "name": "现场拍照",
+      "description": "使用本机布局 · 经纬度、地址、时间、天气",
+      "version": 2,
+      "kind": "native",
+      "template": "templates/mark52.json",
+      "thumbnail": "previews/mark52.png",
+      "sha256": "fb6ed30573ccad598f7f3b8fb5ebed750c0fca10db6ae1175746789201ff1612",
+      "thumbnailSha256": "f0c28ea045ee7675af6be6d16fb84f9e5c921e11b3c129bd456d313aab4180bd"
+    },
+    {
+      "id": "mark106",
+      "category": "dao",
+      "name": "元道水印",
+      "description": "使用本机布局 · 经纬度、地址、时间",
+      "version": 2,
+      "purpose": "时间地点",
+      "kind": "native",
+      "template": "templates/mark106.json",
+      "thumbnail": "previews/mark106.png",
+      "sha256": "4b4d5e90d0897b5dcbd672a27ddf3516ef91128b73b408e6ad6f6b143eeb0ac1",
+      "thumbnailSha256": "bb6046e1f4288baaff13f274869dab1e31eabc1952bd439135517e1a5e089268"
+    },
+    {
+      "id": "mark47",
+      "category": "dao",
+      "name": "疫情防控",
+      "description": "使用本机布局 · 时间、体温、天气、备注",
+      "version": 2,
+      "kind": "native",
+      "template": "templates/mark47.json",
+      "thumbnail": "previews/mark47.png",
+      "sha256": "71121c28a5728ec1ff537f073712737a91f0ea60d5d978c5e007fc19be0f9b43",
+      "thumbnailSha256": "7be5e698b403b672a6800227b32539f16841ceda5f5942fccec114df7fa4e1d4"
     },
     {
       "id": "mark46",
@@ -366,52 +452,17 @@
       "thumbnailSha256": "fda9a109b09e4ab9bbdcaac6340e67eaa43b800ddaf41de6a0f422259af247ea"
     },
     {
-      "id": "frame512",
+      "id": "mark45",
       "category": "dao",
-      "name": "经纬天气",
-      "description": "天气图标配经纬度、海拔和拍摄时间",
+      "name": "通用水印",
+      "description": "使用本机布局 · 现场水印、主题、经纬度、地址",
       "version": 2,
-      "kind": "frame",
-      "template": "templates/frame512.json",
-      "thumbnail": "previews/frame512.png",
-      "sha256": "48a76079d9620b2f0d7115c9d061e8d4e3dc0a78ebb94e3b68bb10940678d640",
-      "thumbnailSha256": "cd0f115a0f015e98e22e4b9c1ea2af7a83d70052bd7559e2c47023ddaba1c19c"
-    },
-    {
-      "id": "mark47",
-      "category": "dao",
-      "name": "疫情防控",
-      "description": "使用本机布局 · 时间、体温、天气、备注",
-      "version": 2,
+      "purpose": "工程记录",
       "kind": "native",
-      "template": "templates/mark47.json",
-      "thumbnail": "previews/mark47.png",
-      "sha256": "71121c28a5728ec1ff537f073712737a91f0ea60d5d978c5e007fc19be0f9b43",
-      "thumbnailSha256": "7be5e698b403b672a6800227b32539f16841ceda5f5942fccec114df7fa4e1d4"
-    },
-    {
-      "id": "mark48",
-      "category": "dao",
-      "name": "消防用具",
-      "description": "使用本机布局 · 大标题、时间、地址、受检单位",
-      "version": 1,
-      "kind": "native",
-      "template": "templates/mark48.json",
-      "thumbnail": "previews/mark48.png",
-      "sha256": "bbf9167313c630350bb3d26c17f777ac38101f83e26c4d32e46439570a1597a0",
-      "thumbnailSha256": "7428882721f88ffbd3a1f26ec3d10a7489789644606a53bf7122879541ba2092"
-    },
-    {
-      "id": "mark52",
-      "category": "dao",
-      "name": "现场拍照",
-      "description": "使用本机布局 · 经纬度、地址、时间、天气",
-      "version": 2,
-      "kind": "native",
-      "template": "templates/mark52.json",
-      "thumbnail": "previews/mark52.png",
-      "sha256": "fb6ed30573ccad598f7f3b8fb5ebed750c0fca10db6ae1175746789201ff1612",
-      "thumbnailSha256": "f0c28ea045ee7675af6be6d16fb84f9e5c921e11b3c129bd456d313aab4180bd"
+      "template": "templates/mark45.json",
+      "thumbnail": "previews/mark45.png",
+      "sha256": "a3ef49a2d20529eada4ce94e2b80f755a9dff020fc128965f71c778e0f2745c6",
+      "thumbnailSha256": "f265dc8984aa95204dfe7de7419b25d5d54089b1e02495d0c2199ef131c6cb64"
     },
     {
       "id": "mark105",
@@ -426,20 +477,52 @@
       "thumbnailSha256": "192b82bdb2b0c01e61480b5e579d63857a17637b68215f512ed7cb0452bb87e3"
     },
     {
-      "id": "mark106",
+      "id": "mark31",
       "category": "dao",
-      "name": "元道水印",
-      "description": "使用本机布局 · 经纬度、地址、时间",
+      "name": "工程记录",
+      "description": "使用本机布局 · 大标题、时间、地址、经纬度",
       "version": 2,
-      "purpose": "时间地点",
-      "also": [
-        "mark"
-      ],
       "kind": "native",
-      "template": "templates/mark106.json",
-      "thumbnail": "previews/mark106.png",
-      "sha256": "4b4d5e90d0897b5dcbd672a27ddf3516ef91128b73b408e6ad6f6b143eeb0ac1",
-      "thumbnailSha256": "bb6046e1f4288baaff13f274869dab1e31eabc1952bd439135517e1a5e089268"
+      "template": "templates/mark31.json",
+      "thumbnail": "previews/mark31.png",
+      "sha256": "0ec2b0fe24e783f89a10ddfaa80ad64331c87c3eccf349dc2a493bcc71525837",
+      "thumbnailSha256": "208c97d164883e9626a1b4ba4cac75976e53bb4ff5996ac37d0905f73937e1c9"
+    },
+    {
+      "id": "mark48",
+      "category": "dao",
+      "name": "消防用具",
+      "description": "使用本机布局 · 大标题、时间、地址、受检单位",
+      "version": 1,
+      "kind": "native",
+      "template": "templates/mark48.json",
+      "thumbnail": "previews/mark48.png",
+      "sha256": "bbf9167313c630350bb3d26c17f777ac38101f83e26c4d32e46439570a1597a0",
+      "thumbnailSha256": "7428882721f88ffbd3a1f26ec3d10a7489789644606a53bf7122879541ba2092"
+    },
+    {
+      "id": "mark32",
+      "category": "dao",
+      "name": "市政环卫",
+      "description": "使用本机布局 · 大标题、时间、地址、责任单位",
+      "version": 2,
+      "kind": "native",
+      "template": "templates/mark32.json",
+      "thumbnail": "previews/mark32.png",
+      "sha256": "b84e8268eb14cf4ee549cfe985fdc16760f51bcfbb2d112682c0254e2f15fd41",
+      "thumbnailSha256": "214af63f5f1cbfcbc258b2d58d333cdbe3a8ed646f23875bf0ceff4c717748dc"
+    },
+    {
+      "id": "frame512",
+      "category": "dao",
+      "name": "经纬天气",
+      "description": "天气图标配经纬度、海拔和拍摄时间",
+      "version": 2,
+      "kind": "frame",
+      "template": "templates/frame512.json",
+      "thumbnail": "previews/frame512.png",
+      "sha256": "48a76079d9620b2f0d7115c9d061e8d4e3dc0a78ebb94e3b68bb10940678d640",
+      "thumbnailSha256": "cd0f115a0f015e98e22e4b9c1ea2af7a83d70052bd7559e2c47023ddaba1c19c"
     },
     {
       "id": "mark111",
@@ -474,9 +557,6 @@
       "description": "使用本机布局 · 工程名称、拍摄时间、天气、地点",
       "version": 2,
       "purpose": "工程记录",
-      "also": [
-        "mark"
-      ],
       "kind": "native",
       "template": "templates/mark9.json",
       "thumbnail": "previews/mark9.png",
@@ -750,9 +830,6 @@
       "description": "使用本机布局 · 工程名称、施工单位、拍摄时间",
       "version": 2,
       "purpose": "工程记录",
-      "also": [
-        "mark"
-      ],
       "kind": "native",
       "template": "templates/mark6144.json",
       "thumbnail": "previews/mark6144.png",
@@ -766,9 +843,6 @@
       "description": "使用本机布局 · 时间、自定义文字、地点",
       "version": 1,
       "purpose": "时间地点",
-      "also": [
-        "mark"
-      ],
       "kind": "native",
       "template": "templates/mark6147.json",
       "thumbnail": "previews/mark6147.png",
@@ -931,19 +1005,6 @@
       "thumbnailSha256": "3486208b3817526595b95edc0ea6c5c8b784d3512d8abe8113a7a96333437e75"
     },
     {
-      "id": "mark2",
-      "category": "mark",
-      "name": "工程记录",
-      "description": "使用本机布局 · 项目名称、施工区域、施工内容、施工负责人",
-      "version": 2,
-      "purpose": "工程记录",
-      "kind": "native",
-      "template": "templates/mark2.json",
-      "thumbnail": "previews/mark2.png",
-      "sha256": "17205b086f87e8ced1436b51d8f93e1a6dfe45004bf0387a861227550a7980b1",
-      "thumbnailSha256": "2b16c0f20de629f610c8113457edf263e5cb4503b2cd3bd40f3df373e14b4094"
-    },
-    {
       "id": "mark11",
       "category": "mark",
       "name": "国家电网水印",
@@ -994,30 +1055,6 @@
       "thumbnailSha256": "70b9a340d9e4c2b47d71a0be3bf423d649593a4a8f62e033fe75ccc44b1cfb4e"
     },
     {
-      "id": "mark0",
-      "category": "other",
-      "name": "铭记这一刻",
-      "description": "使用本机布局 · 时间、内容、地点",
-      "version": 2,
-      "kind": "native",
-      "template": "templates/mark0.json",
-      "thumbnail": "previews/mark0.png",
-      "sha256": "84212145a9b8d81834d886567cf9a40377f11703a1b48a7b1d25119c80d88373",
-      "thumbnailSha256": "9caed44ad047c10e241644c284f8a9e75001a9f578528684f93b4ce266e6f149"
-    },
-    {
-      "id": "mark7",
-      "category": "other",
-      "name": "现场拍照",
-      "description": "使用本机布局 · 时间、经纬度、地点、海拔",
-      "version": 2,
-      "kind": "native",
-      "template": "templates/mark7.json",
-      "thumbnail": "previews/mark7.png",
-      "sha256": "b13c8fd8d927504330a13a4348e54fd37768c18a4920629e0298712586ac3a8f",
-      "thumbnailSha256": "0c1595a14c36f030a30acaadd2a56b8f74291897cba2926bd67197e3d38f239d"
-    },
-    {
       "id": "mark10",
       "category": "other",
       "name": "会议记录2",
@@ -1028,30 +1065,6 @@
       "thumbnail": "previews/mark10.png",
       "sha256": "02620fb57272f4cd14f41ac80dc04bb62017509e6aa961c01971338c504dff76",
       "thumbnailSha256": "2fe9c78154dfd7c8d0eb88f785d75b4d32319dfd4164efe328048b0750e0429b"
-    },
-    {
-      "id": "mark29",
-      "category": "other",
-      "name": "经典时间地点",
-      "description": "使用本机布局 · 时间、地点",
-      "version": 2,
-      "kind": "native",
-      "template": "templates/mark29.json",
-      "thumbnail": "previews/mark29.png",
-      "sha256": "0895baca2de2aac29f342edadf2cec45734b558decda588c42516ee79607520e",
-      "thumbnailSha256": "2f9e91d9d0b8156a45ea2e49ee560ceba149136ee1bf408bc1d5b618e135a057"
-    },
-    {
-      "id": "mark32",
-      "category": "other",
-      "name": "市政环卫",
-      "description": "使用本机布局 · 大标题、时间、地址、责任单位",
-      "version": 2,
-      "kind": "native",
-      "template": "templates/mark32.json",
-      "thumbnail": "previews/mark32.png",
-      "sha256": "b84e8268eb14cf4ee549cfe985fdc16760f51bcfbb2d112682c0254e2f15fd41",
-      "thumbnailSha256": "214af63f5f1cbfcbc258b2d58d333cdbe3a8ed646f23875bf0ceff4c717748dc"
     },
     {
       "id": "mark33",
@@ -1126,18 +1139,6 @@
       "thumbnailSha256": "b7ebdb6fd5b3ad25ffc0667035a60a020e1568c2f1a0aa6c98822f29144f8605"
     },
     {
-      "id": "mark39",
-      "category": "other",
-      "name": "纪念日水印",
-      "description": "使用本机布局 · 事件、位置、事件时间、时间",
-      "version": 2,
-      "kind": "native",
-      "template": "templates/mark39.json",
-      "thumbnail": "previews/mark39.png",
-      "sha256": "cc5df26b3a9ebf34e8e5fe609a2fc3ac34f021e96d9800bdf12e86d567168886",
-      "thumbnailSha256": "d76a3c1c8713098c9286e8a14ffc370af49667640393cd87b6b55981cf43487c"
-    },
-    {
       "id": "mark40",
       "category": "other",
       "name": "生日水印",
@@ -1172,18 +1173,6 @@
       "thumbnail": "previews/mark107.png",
       "sha256": "125d13e92863fd72f9af4608829d75a375b45269cae4754dfab7716a825b0b1f",
       "thumbnailSha256": "e403dc147aac8a5cf6d4acde47a02f0a98da647fe06eadb0cfdef1588828c618"
-    },
-    {
-      "id": "mark109",
-      "category": "other",
-      "name": "经纬度水印",
-      "description": "使用本机布局 · 经纬度、位置、时间",
-      "version": 2,
-      "kind": "native",
-      "template": "templates/mark109.json",
-      "thumbnail": "previews/mark109.png",
-      "sha256": "a8ac6abae90624f9e04d68c9b06b1ec0125bd24f2bb60fa4ccb03138d21827ab",
-      "thumbnailSha256": "e96fee8247ccdad02e45a8ddf26dbf362d44098ba92ebdb7acde9d292fe71d45"
     },
     {
       "id": "mark115",
