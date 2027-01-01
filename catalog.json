@@ -827,13 +827,13 @@
       "id": "mark6144",
       "category": "day",
       "name": "电网水印",
-      "description": "使用本机布局 · 工程名称、施工单位、拍摄时间",
-      "version": 2,
+      "description": "使用本机布局 · 工程名称、施工单位、拍摄时间。表格默认放在右下角，不额外叠加角标。",
+      "version": 3,
       "purpose": "工程记录",
       "kind": "native",
       "template": "templates/mark6144.json",
       "thumbnail": "previews/mark6144.png",
-      "sha256": "0166695e44d8c02f448eafcc4ca3beff8f80cb3e20a18a32dc5152667d6c8e4a",
+      "sha256": "b2d9a79d87f953a16c52ae72683ae656d99cdcee2d9d7d36c246f19ae2071796",
       "thumbnailSha256": "2c9b97f272ade2ae405744c53f31dd32f703b2a3524cd52a4de4d5c38b5d0903"
     },
     {
