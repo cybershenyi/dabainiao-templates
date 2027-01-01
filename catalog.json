@@ -209,12 +209,12 @@
       "id": "lucy400",
       "category": "film",
       "name": "Lucy400",
-      "description": "胶片边框 · 照片模式",
-      "version": 2,
+      "description": "片号表示你在本机用 Lucy400 拍的第几张照片。批量添加时按本批顺序从 01 开始编号。",
+      "version": 3,
       "kind": "frame",
       "template": "templates/lucy400.json",
       "thumbnail": "previews/lucy400.png",
-      "sha256": "021b0d6dc7a79945726b24248a2fb42ada35b6914ec4856572bf5cf994cb9159",
+      "sha256": "a657d2c6b19fc55b104bb7295cff9fe5fe059b1736f01e0b404f9aa3a0bd61e2",
       "thumbnailSha256": "586993c69f0b673edec1ec93b04105857231a91d58b460bd64727ba3e52efcdc"
     },
     {

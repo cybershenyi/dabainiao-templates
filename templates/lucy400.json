@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "lucy400",
   "name": "Lucy400",
-  "version": 2,
-  "description": "胶片边框 · 照片模式",
+  "version": 3,
+  "description": "片号表示你在本机用 Lucy400 拍的第几张照片。批量添加时按本批顺序从 01 开始编号。",
   "baseId": -400,
   "native": true
 }
