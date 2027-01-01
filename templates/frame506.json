@@ -3,11 +3,11 @@
   "id": "frame506",
   "name": "新年相纸",
   "description": "白色相纸留边，右下角印有新年祝福",
-  "version": 2,
+  "version": 3,
   "baseId": -506,
   "frame": {
     "background": 0,
     "mode": 0,
-    "model": true
+    "model": false
   }
 }

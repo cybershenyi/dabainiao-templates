@@ -2,12 +2,12 @@
   "schema": 1,
   "id": "frame518",
   "name": "001",
-  "description": "品牌、镜头参数和时间地点可逐排替换",
-  "version": 2,
+  "description": "大白鸟彩色圆标、镜头参数和时间地点可逐排替换",
+  "version": 3,
   "baseId": -518,
   "frame": {
     "size": 1,
-    "row1": 1,
+    "row1": 48,
     "row2": 2,
     "row3": 3
   }

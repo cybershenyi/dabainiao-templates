@@ -2,14 +2,14 @@
   "schema": 1,
   "id": "frame503",
   "name": "徕卡画框",
-  "description": "白底画框，机型与镜头参数分列两侧",
-  "version": 2,
+  "description": "白底画框显示日期和镜头参数，可开启机型",
+  "version": 3,
   "baseId": -503,
   "frame": {
     "background": 0,
     "location": 1,
     "time": true,
-    "model": true,
+    "model": false,
     "lens": true
   }
 }

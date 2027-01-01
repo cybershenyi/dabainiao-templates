@@ -43,7 +43,7 @@ def frame_option(base, key, value):
     if key in ('size', 'vertical', 'horizontal'):
         return integer(value, 0, 2)
     if key == 'logo':
-        return base in (-503, -505, -519) and integer(value, 1, 47) and (value in (1, 9) or value >= 15)
+        return base in (-503, -505, -519) and integer(value, 1, 48) and (value in (1, 9) or value >= 15)
     if key == 'location':
         return integer(value, 0, 3 if base in (-511, -512) else 2)
     if key == 'mode':
@@ -51,7 +51,7 @@ def frame_option(base, key, value):
     if key == 'background':
         return base in (-503, -506) and integer(value, 0, 3 if base == -503 else 1)
     if key in ('row1', 'row2', 'row3'):
-        return base == -518 and integer(value, 0, 47)
+        return base == -518 and integer(value, 0, 48)
     if key in ('row1Font', 'row2Font', 'row3Font'):
         return base == -518 and integer(value, 0, 8)
     if key in ('row1Text', 'row2Text', 'row3Text'):
@@ -178,7 +178,7 @@ def main():
         row.update(template='templates/' + path.name, thumbnail='previews/' + img.name,
                    sha256=hashlib.sha256(data).hexdigest(), thumbnailSha256=hashlib.sha256(png).hexdigest())
         result.append(row)
-        if (not item.get('native') and item.get('baseId') != -519
+        if (not item.get('native') and item.get('baseId') != -519 and item.get('frame',{}).get('row1') != 48
                 and not any(k == 'logo' or k.endswith('Font') for k in item.get('frame', {}))):
             legacy.append(row)
     if set(assignments) != {row['id'] for row in result}:

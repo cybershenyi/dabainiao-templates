@@ -51,133 +51,121 @@
       "id": "frame502",
       "category": "mi",
       "name": "胶片底栏",
-      "description": "黑色窄底栏，金色小字记录时间、机型和参数",
-      "version": 2,
+      "description": "黑色窄底栏，金色小字记录时间和镜头参数",
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame502.json",
       "thumbnail": "previews/frame502.png",
-      "sha256": "13eeebfe7e23e569dede7823deb85b93dd48f8f64b7308160342ec6629da2075",
-      "thumbnailSha256": "d35992b6a55371881622fc9a4dfbbff169ba23672e058cd207b8a931dc3d7998"
+      "sha256": "cace40bbed96cf1a49305d6c501c659e831f1a01b6c6db516f1aecb0e2278ad8",
+      "thumbnailSha256": "cc8775b1e24ab2c0da030462376fec8f37d9bc093e6a7b3348403a6ef7c51fb2"
     },
     {
       "id": "frame503",
       "category": "mi",
       "name": "徕卡画框",
-      "description": "白底画框，机型与镜头参数分列两侧",
-      "version": 2,
+      "description": "白底画框显示日期和镜头参数，可开启机型",
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame503.json",
       "thumbnail": "previews/frame503.png",
-      "sha256": "025377fa392f1de662592df6bbcf9674547ede80fec8e13c448deace4a5940be",
-      "thumbnailSha256": "e97e7e7044cc74bd4d742bb69597520105189017d199db7a54bc2b69b93cf782"
+      "sha256": "ed93fc19acb04d9b9364b3d2d9ac46dce1bdad89cdab23081c356d1bc4a3365d",
+      "thumbnailSha256": "f7e6929fe111e17e348310b1cd7c2bb38e5d4c5daccad29a8401ccda2cc00144"
     },
     {
       "id": "frame504",
       "category": "mi",
       "name": "胶片黑框",
       "description": "黑色胶片边框，上方标坐标，下方排拍摄参数",
-      "version": 2,
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame504.json",
       "thumbnail": "previews/frame504.png",
-      "sha256": "09df1ad7e15b7c07c24058150126ed971a9309d39ac4a1a3dacf5adb314db13c",
-      "thumbnailSha256": "c38ad90b4ec19db8d24c23b6df2fd8a50dd7c99d742dbdca450cfd944d390f6d"
+      "sha256": "74c3288f54dfaa855d51081672326e9f894108633becb6a77e616c0d20156ca0",
+      "thumbnailSha256": "db672f82af1a823f435a5671b0b75eebd4d731dfed21ff84205116d23de17856"
     },
     {
       "id": "frame505",
       "category": "mi",
       "name": "徕卡经典",
-      "description": "徕卡红标居中，机型与参数依次排在下方",
-      "version": 2,
+      "description": "徕卡红标居中，下方显示拍摄参数、位置和时间",
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame505.json",
       "thumbnail": "previews/frame505.png",
-      "sha256": "5cb9321e0150891843ec8793fc35e5b1df9444e66b559de139949558caa01f12",
-      "thumbnailSha256": "882db7e556565493ffd8b089f371b581148768b80519f688cb3f8393093518ca"
+      "sha256": "659f4cc23352ff964e2b1f756fcfe0c1b3c8822d25ea254715c3a59976da62dd",
+      "thumbnailSha256": "bee2d7e640a2a6b08599538e621f011b0a2a60ba2de54779ba3379f509924e88"
     },
     {
       "id": "frame506",
       "category": "mi",
       "name": "新年相纸",
       "description": "白色相纸留边，右下角印有新年祝福",
-      "version": 2,
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame506.json",
       "thumbnail": "previews/frame506.png",
-      "sha256": "12a89921fa72ce8dea62b2bebcbbec60e702c143c72141cf189f95ec5a9eec71",
-      "thumbnailSha256": "a600a64bca187be84ab173a1e662767c21b831ea5b9933029c40c4ff09b0f7d3"
+      "sha256": "bc325f6c93ccbb58080b304eb2542dbc0fbbb09378cdd341d9600fc8ee020de3",
+      "thumbnailSha256": "b3ba656be30e157cc453054654103e46c8b809f906d8f499d7755a2dca9eb17d"
     },
     {
       "id": "frame507",
       "category": "mi",
       "name": "新年叠字",
       "description": "白金双色无衬线新年祝福，搭配星芒和拍摄参数",
-      "version": 2,
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame507.json",
       "thumbnail": "previews/frame507.png",
-      "sha256": "742360b0ba71d1e94bc2222c4a30f6e2b6e3858e8777ca5b2f4e4f8a4a2ab9ca",
-      "thumbnailSha256": "60125ae8ed6bf0bf5922939f8e96afb4b0254ef75c7d6aba90e525623dd32010"
-    },
-    {
-      "id": "frame518",
-      "category": "black",
-      "name": "001",
-      "description": "品牌、镜头参数和时间地点可逐排替换",
-      "version": 2,
-      "kind": "frame",
-      "template": "templates/frame518.json",
-      "thumbnail": "previews/frame518.png",
-      "sha256": "b027216fbb3a42e46e817f0c569052aa7e109b9ab5e1df05f0c62e816b751457",
-      "thumbnailSha256": "328a6f07ec9962c7d9a02f4e010eaa486928baefef97bfb7e6f77fdd789dfa59"
+      "sha256": "016afab97907012c50bc545f9ce5e8ed25105a1049ac51521c7aa86c449b1326",
+      "thumbnailSha256": "35f5bfb57865c3f97bfe372d222a520b8f66207a6ff0b79cdf490ee4d44a46fd"
     },
     {
       "id": "frame514",
       "category": "black",
       "name": "双反底栏",
       "description": "双反相机标志与拍摄时间地点",
-      "version": 2,
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame514.json",
       "thumbnail": "previews/frame514.png",
-      "sha256": "0e55caf2589f8bd374e92b2a6125d1cab694b98e2d2f36906b5d6dbb78497da1",
-      "thumbnailSha256": "0375742ab251f8fce0f8be47f57521a00c9411cb499038449547b7535f5314f8"
+      "sha256": "114f46db6620f91b7743de6ef295391ffdabd20fb412f0cfc8dfceef10557bad",
+      "thumbnailSha256": "f9aa180cc7c52384aa5ea51df506a5ddc931757c454542335d1cda29a14e3889"
     },
     {
       "id": "frame515",
       "category": "black",
       "name": "双反白框",
       "description": "三行拍摄信息与四周留白",
-      "version": 2,
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame515.json",
       "thumbnail": "previews/frame515.png",
-      "sha256": "dbf50e68bb9614f717319bac9b73dc27739193c2deb8e66edc117d94b117fe13",
-      "thumbnailSha256": "5340ab6a4545a446113e4f02fe0a25e847fee984b854f2c1b69e5a11253792b6"
+      "sha256": "d6a8d8a310486be657cd1e918ed5272cb8221108b3b6ed9eea631fb245a9fd28",
+      "thumbnailSha256": "bcbd2b01776529cbf1f8877af24f0aa574c1943a79d478a4a44822c0826b1288"
     },
     {
       "id": "frame516",
       "category": "black",
       "name": "哈苏叠字",
-      "description": "居中白字显示机型、镜头参数与时间",
-      "version": 2,
+      "description": "居中白字显示镜头参数与时间",
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame516.json",
       "thumbnail": "previews/frame516.png",
-      "sha256": "aa45d4670d1546a8e80ae46bed825bb424b02358a712673b8359de0cede11086",
-      "thumbnailSha256": "da7d6c0c1ae08f67447ec123c2c4775a7e9d0a0fff2ad4d1e2987dce66794580"
+      "sha256": "3ba9bbdb211696e01eeb405a05056317fa9f2bee531c774a22e874106e82bc9f",
+      "thumbnailSha256": "5de727f821c9dc4c15ba691653565f075f37dfb02b89d89b601cf54674a5e28d"
     },
     {
       "id": "frame517",
       "category": "black",
       "name": "哈苏橙点",
-      "description": "机型与橙点时间地点分栏显示",
-      "version": 2,
+      "description": "橙点分隔时间和地点，可开启机型",
+      "version": 3,
       "kind": "frame",
       "template": "templates/frame517.json",
       "thumbnail": "previews/frame517.png",
-      "sha256": "8902c94627e1c65b360e129fdd86e9c3ef475d4fc53f101379aaeb812bbf0b5b",
-      "thumbnailSha256": "756feb624c7da5d5371771af7b3401f2a82f957c93030533e81cac8da9fdd52f"
+      "sha256": "7d462c5e6a463d1eccda5d1bc4750a1be426037d4f322ebf0c87a9f83dd94dd3",
+      "thumbnailSha256": "fd7e87f437ce32ee87d0eecb7b7a11674ecd08a87cc688a144a03fe8f759f17f"
     },
     {
       "id": "frame513",
