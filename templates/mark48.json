@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "mark48",
   "name": "消防用具",
-  "version": 1,
-  "description": "使用本机布局 · 大标题、时间、地址、受检单位",
+  "version": 2,
+  "description": "使用本机布局 · 大标题、时间、地址、受检单位。默认搭配弧形角标，不显示某日防伪码。",
   "baseId": 48,
   "native": true
 }

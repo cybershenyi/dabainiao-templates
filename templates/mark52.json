@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "mark52",
   "name": "现场拍照",
-  "version": 2,
-  "description": "使用本机布局 · 经纬度、地址、时间、天气",
+  "version": 3,
+  "description": "使用本机布局 · 经纬度、地址、时间、天气。默认搭配弧形角标，不显示某日防伪码。",
   "baseId": 52,
   "native": true
 }
