@@ -981,15 +981,15 @@
     {
       "id": "mark110",
       "category": "mark",
-      "name": "工程旁站记录",
+      "name": "工程水印",
       "description": "使用本机布局 · 工程名称、日期、施工区域、施工内容",
-      "version": 2,
+      "version": 3,
       "purpose": "工程记录",
       "kind": "native",
       "template": "templates/mark110.json",
       "thumbnail": "previews/mark110.png",
-      "sha256": "81ec77fff7ecdf372590c31c7566ad93cb666f47bf145ef0ab5d56ec90fc63c9",
-      "thumbnailSha256": "e8bf0c182f312a087b0fca564141f14cf4a7c2db84e1d127a0d96df7527d1972"
+      "sha256": "40ac9cb25ac7ca5bc60ef595871e0c6e582124fe7614adf4f34a8803c992fed1",
+      "thumbnailSha256": "192680edc0d4442b377aaba8291c83fa40dd30bd966aed9e628540a3614a1749"
     },
     {
       "id": "mark27",
