@@ -3,7 +3,7 @@
   "id": "frame512",
   "name": "经纬天气",
   "description": "天气图标配经纬度、海拔和拍摄时间",
-  "version": 1,
+  "version": 2,
   "baseId": -512,
   "frame": {
     "size": 1,

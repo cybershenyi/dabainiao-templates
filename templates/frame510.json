@@ -3,7 +3,7 @@
   "id": "frame510",
   "name": "工程记录",
   "description": "蓝色标题栏，分项记录施工区域和施工内容",
-  "version": 1,
+  "version": 2,
   "baseId": -510,
   "frame": {
     "size": 1,

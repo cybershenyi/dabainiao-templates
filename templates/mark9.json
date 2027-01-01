@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "mark9",
-  "name": "工程记录",
-  "version": 1,
+  "name": "工程水印",
+  "version": 2,
   "description": "使用本机布局 · 工程名称、拍摄时间、天气、地点",
   "baseId": 9,
   "native": true

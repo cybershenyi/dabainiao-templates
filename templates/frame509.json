@@ -3,7 +3,7 @@
   "id": "frame509",
   "name": "电子时钟",
   "description": "电子时钟配一行可编辑的短句",
-  "version": 2,
+  "version": 3,
   "baseId": -509,
   "frame": {
     "size": 1,

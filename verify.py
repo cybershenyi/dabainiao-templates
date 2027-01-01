@@ -7,7 +7,7 @@ root=Path(__file__).resolve().parent
 def check(old=None):
     with tempfile.TemporaryDirectory() as tmp:
         stage=Path(tmp)
-        for name in ('categories.json','capabilities.json','previews','templates'):
+        for name in ('categories.json','capabilities.json','filters.json','previews','templates'):
             path=root/name
             if path.is_dir():shutil.copytree(path,stage/name)
             else:shutil.copyfile(path,stage/name)

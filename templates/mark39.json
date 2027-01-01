@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark39",
   "name": "纪念日水印",
-  "version": 1,
+  "version": 2,
   "description": "使用本机布局 · 事件、位置、事件时间、时间",
   "baseId": 39,
   "native": true

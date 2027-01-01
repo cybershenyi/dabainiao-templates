@@ -3,7 +3,7 @@
   "id": "frame503",
   "name": "徕卡画框",
   "description": "白底画框，机型与镜头参数分列两侧",
-  "version": 1,
+  "version": 2,
   "baseId": -503,
   "frame": {
     "background": 0,

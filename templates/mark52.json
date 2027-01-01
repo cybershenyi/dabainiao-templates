@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "mark52",
-  "name": "现场拍照水印",
-  "version": 1,
+  "name": "现场拍照",
+  "version": 2,
   "description": "使用本机布局 · 经纬度、地址、时间、天气",
   "baseId": 52,
   "native": true

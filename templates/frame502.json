@@ -3,7 +3,7 @@
   "id": "frame502",
   "name": "胶片底栏",
   "description": "黑色窄底栏，金色小字记录时间、机型和参数",
-  "version": 1,
+  "version": 2,
   "baseId": -502,
   "frame": {
     "time": true,

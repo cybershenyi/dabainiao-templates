@@ -3,7 +3,7 @@
   "id": "frame515",
   "name": "双反白框",
   "description": "三行拍摄信息与四周留白",
-  "version": 1,
+  "version": 2,
   "baseId": -515,
   "frame": {
     "time": true,

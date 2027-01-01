@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "mark106",
-  "name": "现场拍照",
-  "version": 1,
-  "description": "使用本机布局 · 现场水印、经纬度、IMEI、时间",
+  "name": "元道水印",
+  "version": 2,
+  "description": "使用本机布局 · 经纬度、地址、时间",
   "baseId": 106,
   "native": true
 }

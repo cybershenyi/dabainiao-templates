@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark113",
   "name": "日常水印",
-  "version": 1,
+  "version": 2,
   "description": "使用本机布局 · 标题、时间、地点、天气",
   "baseId": 113,
   "native": true

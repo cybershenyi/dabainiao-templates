@@ -3,7 +3,7 @@
   "id": "frame518",
   "name": "001",
   "description": "品牌、镜头参数和时间地点可逐排替换",
-  "version": 1,
+  "version": 2,
   "baseId": -518,
   "frame": {
     "size": 1,

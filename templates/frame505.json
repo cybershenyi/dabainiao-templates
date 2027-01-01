@@ -3,7 +3,7 @@
   "id": "frame505",
   "name": "徕卡经典",
   "description": "徕卡红标居中，机型与参数依次排在下方",
-  "version": 1,
+  "version": 2,
   "baseId": -505,
   "frame": {
     "size": 1,

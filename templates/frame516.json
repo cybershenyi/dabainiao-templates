@@ -3,7 +3,7 @@
   "id": "frame516",
   "name": "哈苏叠字",
   "description": "居中白字显示机型、镜头参数与时间",
-  "version": 1,
+  "version": 2,
   "baseId": -516,
   "frame": {
     "time": true,

@@ -3,7 +3,7 @@
   "id": "frame511",
   "name": "现场拍照",
   "description": "中央标注现场拍照，角落记录时间、天气和位置",
-  "version": 1,
+  "version": 2,
   "baseId": -511,
   "frame": {
     "size": 1,

@@ -3,7 +3,7 @@
   "id": "frame501",
   "name": "经典参数",
   "description": "左下角分行显示镜头参数、坐标和时间",
-  "version": 1,
+  "version": 2,
   "baseId": -501,
   "frame": {
     "size": 0,

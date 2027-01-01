@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "mark6",
-  "name": "品牌图片",
-  "version": 1,
+  "name": "品牌宣传",
+  "version": 2,
   "description": "使用本机布局 · 拍摄时间、重点内容、宣传语、业务",
   "baseId": 6,
   "native": true

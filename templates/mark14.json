@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "mark14",
-  "name": "记录 02",
-  "version": 1,
-  "description": "使用本机布局 · 大标题、小标题、时间、天气",
+  "name": "执勤水印",
+  "version": 2,
+  "description": "使用本机布局 · 大标题、小标题、时间、地点",
   "baseId": 14,
   "native": true
 }

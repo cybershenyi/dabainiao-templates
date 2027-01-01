@@ -631,8 +631,7 @@
   "mark6144": {
     "color": true,
     "switches": [
-      "地点",
-      "时间"
+      "地点"
     ]
   },
   "mark6145": {
@@ -717,5 +716,35 @@
       "海拔",
       "经纬度"
     ]
+  },
+  "mark6104": {
+    "color": false,
+    "switches": [],
+    "baseOnly": true
+  },
+  "mark6106": {
+    "color": false,
+    "switches": [],
+    "baseOnly": true
+  },
+  "mark6107": {
+    "color": false,
+    "switches": [],
+    "baseOnly": true
+  },
+  "mark6152": {
+    "color": false,
+    "switches": [],
+    "baseOnly": true
+  },
+  "mark6154": {
+    "color": false,
+    "switches": [],
+    "baseOnly": true
+  },
+  "mark6157": {
+    "color": false,
+    "switches": [],
+    "baseOnly": true
   }
 }

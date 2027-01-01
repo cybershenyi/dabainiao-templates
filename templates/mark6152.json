@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mark6152",
+  "name": "自动识别车牌号",
+  "version": 1,
+  "description": "需 1.0.2 及以上 · 车牌号、时间、地点、经纬度",
+  "baseId": 6152,
+  "native": true
+}

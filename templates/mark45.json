@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "mark45",
-  "name": "现场拍照",
-  "version": 1,
+  "name": "通用水印",
+  "version": 2,
   "description": "使用本机布局 · 现场水印、主题、经纬度、地址",
   "baseId": 45,
   "native": true

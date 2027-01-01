@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark29",
   "name": "经典时间地点",
-  "version": 1,
+  "version": 2,
   "description": "使用本机布局 · 时间、地点",
   "baseId": 29,
   "native": true

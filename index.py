@@ -8,7 +8,14 @@ import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-EXCLUDED = {'morning', 'field-notes', 'sea-breeze'}
+# Keep old JSON and PNG paths available for cached and installed templates.
+# 1.0.2 omits older day layouts and mark16/mark21 lack native views.
+ARCHIVED = {
+    8, 12, 13, 15, 16, 21, 22, 42, 50, 100, 101, 102, 108,
+    119, 120, 201, 6101, 6102, 6103, 6108, 6110, 6120,
+    6121, 6124, 6134, 6143, 6145, 6150, 6155, 6156, 6158,
+}
+EXCLUDED = {'mark41', 'morning', 'field-notes', 'sea-breeze'} | {'mark' + str(i) for i in ARCHIVED}
 COMMON = {'schema', 'id', 'name', 'version', 'description', 'baseId'}
 FLAGS = {'model', 'time', 'lens', 'center', 'badge', 'icon', 'weatherOn', 'altitudeOn'}
 
@@ -33,6 +40,8 @@ def frame_option(base, key, value):
     # Mirror the per-style allowlist in FramePreset.
     if key in ('size', 'vertical', 'horizontal'):
         return integer(value, 0, 2)
+    if key == 'logo':
+        return base in (-503, -505, -519) and integer(value, 1, 47) and (value in (1, 9) or value >= 15)
     if key == 'location':
         return integer(value, 0, 3 if base in (-511, -512) else 2)
     if key == 'mode':
@@ -52,7 +61,7 @@ def frame_option(base, key, value):
     if key == 'accent':
         return base in (-502, -504, -510, -513) and colour(value)
     if key == 'lineSpacing':
-        return base in (-501, -505, -512) and integer(value, 90, 150)
+        return base in (-501, -505, -512, -519) and integer(value, 90, 150)
     return False
 
 
@@ -74,12 +83,14 @@ def validate(item, uid):
         caps = json.loads((ROOT/'capabilities.json').read_text(encoding='utf8')).get('mark'+str(base))
         if not caps or 'accent' in item and (not caps['color'] or not colour(item['accent'])):
             raise ValueError(f'{uid}: unknown layout or unsupported color')
+        if caps.get('baseOnly') and ('switches' in item or 'accent' in item):
+            raise ValueError(f'{uid}: base layout only')
         switches = item.get('switches', {})
         if not isinstance(switches,dict) or any(k not in caps['switches'] or type(v) is not bool for k,v in switches.items()):
             raise ValueError(f'{uid}: unsupported field')
     elif 'frame' in item:
         args = item['frame']
-        if (not set(item) <= COMMON | {'frame'} or not integer(base, -518, -501)
+        if (not set(item) <= COMMON | {'frame'} or not integer(base, -519, -501)
                 or not isinstance(args, dict)):
             raise ValueError(f'{uid}: invalid frame')
         if base==-518 and all(args.get('row'+str(i))==0 for i in (1,2,3)):
@@ -118,17 +129,26 @@ def valid_png(png):
 
 
 def main():
-    categories, assignments = [], {}
+    filters=json.loads((ROOT / 'filters.json').read_text(encoding='utf-8'))
+    categories, assignments, extra = [], {}, {}
     for item in json.loads((ROOT / "categories.json").read_text(encoding="utf-8")):
         cid = item["id"]
         if (not re.fullmatch("[a-z0-9_-]{1,40}", cid) or not text(item["name"], 18)
                 or not item["name"] or any(c["id"] == cid or c["name"] == item["name"] for c in categories)):
             raise ValueError("Invalid category " + cid)
         categories.append(dict(id=cid, name=item["name"]))
+        for uid in item.get("also", []):
+            if cid in extra.setdefault(uid, []):
+                raise ValueError("Duplicate secondary category " + uid)
+            extra[uid].append(cid)
         for uid in item["templates"]:
             if uid in assignments or uid in EXCLUDED:
                 raise ValueError("Duplicate or retired template " + uid)
             assignments[uid] = cid
+    if set(filters)-set(assignments): raise ValueError("Unknown filter template")
+    for uid, groups in extra.items():
+        if uid not in assignments or assignments[uid] in groups:
+            raise ValueError("Invalid secondary category " + uid)
     result, ids, legacy = [], set(), []
     paths = sorted((ROOT / 'templates').glob('*.json'))
     if not 1 <= len(paths) <= 512:
@@ -148,17 +168,27 @@ def main():
         if not valid_png(png):
             raise ValueError(img.name)
         row = dict(id=uid, category=assignments[uid], name=item['name'], description=item.get('description', ''), version=item['version'])
+        if uid in filters:
+            entry=filters[uid]
+            if entry.get('purpose') not in ('执勤巡逻','考勤打卡','工程记录','物业管理','品质巡检','时间地点','其他'):
+                raise ValueError(uid)
+            row['purpose']=entry['purpose']
+            if 'displayName' in entry:
+                if not text(entry['displayName'],32) or not entry['displayName']: raise ValueError(uid)
+                row['displayName']=entry['displayName']
+        if uid in extra: row["also"] = extra[uid]
         if 'frame' in item or item.get('baseId')==-400: row['kind']='frame'
         elif item.get('native'): row['kind']='native'
         row.update(template='templates/' + path.name, thumbnail='previews/' + img.name,
                    sha256=hashlib.sha256(data).hexdigest(), thumbnailSha256=hashlib.sha256(png).hexdigest())
         result.append(row)
-        if not item.get('native') and not any(k.endswith('Font') for k in item.get('frame',{})):
+        if (not item.get('native') and item.get('baseId') != -519
+                and not any(k == 'logo' or k.endswith('Font') for k in item.get('frame', {}))):
             legacy.append(row)
     if set(assignments) != {row['id'] for row in result}:
         raise ValueError("Missing template")
     result.sort(key=lambda r: list(assignments).index(r["id"]))
-    raw = (json.dumps({'schema': 1, 'categories': categories, 'templates': result}, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+    raw = (json.dumps({'schema': 1, 'grouping': 1, 'categories': categories, 'templates': result}, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
     if len(raw) > 512 * 1024:
         raise ValueError('Index too large')
     legacy.sort(key=lambda r: list(assignments).index(r['id']))
