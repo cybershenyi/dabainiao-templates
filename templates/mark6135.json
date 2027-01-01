@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6135",
   "name": "元道经纬水印",
-  "version": 2,
+  "version": 3,
   "description": "使用本机布局 · 经纬度、地址、时间",
   "baseId": 6135,
   "native": true

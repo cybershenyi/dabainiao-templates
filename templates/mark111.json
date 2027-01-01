@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark111",
   "name": "时间地点天气",
-  "version": 2,
+  "version": 3,
   "description": "使用本机布局 · 时间、地点、天气、经纬度",
   "baseId": 111,
   "native": true

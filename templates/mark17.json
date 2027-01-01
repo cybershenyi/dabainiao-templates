@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark17",
   "name": "大时刻水印",
-  "version": 1,
+  "version": 2,
   "description": "使用本机布局 · 时间、地点",
   "baseId": 17,
   "native": true

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark46",
   "name": "考勤打卡",
-  "version": 3,
+  "version": 4,
   "description": "使用本机布局 · 地点、时间、经纬度、备注。默认搭配弧形角标，不显示某日防伪码。",
   "baseId": 46,
   "native": true

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark26",
   "name": "纯日期水印",
-  "version": 1,
+  "version": 2,
   "description": "使用本机布局 · 时间",
   "baseId": 26,
   "native": true

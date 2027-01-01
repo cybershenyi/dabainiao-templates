@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark40",
   "name": "生日水印",
-  "version": 2,
+  "version": 3,
   "description": "使用本机布局 · 时间、位置、文案",
   "baseId": 40,
   "native": true

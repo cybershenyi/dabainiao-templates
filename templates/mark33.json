@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark33",
   "name": "旅行水印",
-  "version": 2,
+  "version": 3,
   "description": "使用本机布局 · 时间、地点",
   "baseId": 33,
   "native": true

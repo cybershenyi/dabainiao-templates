@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark28",
   "name": "自定义水印",
-  "version": 1,
+  "version": 2,
   "description": "使用本机布局 · 时间、地点、经纬度",
   "baseId": 28,
   "native": true

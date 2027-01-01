@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6105",
   "name": "宝宝年龄水印",
-  "version": 1,
+  "version": 2,
   "description": "使用本机布局 · 时间、宝宝昵称、出生日期",
   "baseId": 6105,
   "native": true

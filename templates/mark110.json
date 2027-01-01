@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "mark110",
   "name": "工程水印",
-  "version": 3,
-  "description": "使用本机布局 · 工程名称、日期、施工区域、施工内容",
+  "version": 4,
+  "description": "使用本机布局 · 蓝色工程标题、日期、施工区域、施工内容、施工负责人、天气、地点、经纬度、施工单位",
   "baseId": 110,
   "native": true
 }

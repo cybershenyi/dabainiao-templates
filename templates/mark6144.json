@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6144",
   "name": "电网水印",
-  "version": 3,
+  "version": 4,
   "description": "使用本机布局 · 工程名称、施工单位、拍摄时间。表格默认放在右下角，不额外叠加角标。",
   "baseId": 6144,
   "native": true

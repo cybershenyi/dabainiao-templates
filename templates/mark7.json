@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark7",
   "name": "现场拍照",
-  "version": 2,
+  "version": 3,
   "description": "使用本机布局 · 时间、经纬度、地点、海拔",
   "baseId": 7,
   "native": true

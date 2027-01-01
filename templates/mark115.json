@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark115",
   "name": "工程记录",
-  "version": 2,
+  "version": 3,
   "description": "使用本机布局 · 工程名称、施工区域、施工内容、施工责任人",
   "baseId": 115,
   "native": true

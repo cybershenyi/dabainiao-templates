@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6104",
   "name": "高亮水印",
-  "version": 1,
+  "version": 2,
   "description": "需 1.0.2 及以上 · 时间、天气、地点、备注",
   "baseId": 6104,
   "native": true
