@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="872" height="306" viewBox="0 0 872 306" role="img" aria-labelledby="title description">
+  <title id="title">四种拼图排版示意</title>
+  <desc id="description">班前交底按原比例上下排列，工作汇报使用三列竖格，整改前后使用两列方格，施工日志首图通栏。</desc>
+  <rect width="872" height="306" rx="16" fill="#f1f4f8"/>
+  <defs>
+    <g id="paper">
+      <rect width="196" height="231" y="3" rx="9" fill="#dce2eb"/>
+      <rect width="196" height="231" rx="9" fill="#fff" stroke="#e0e6ee"/>
+      <path d="M16 46H54M142 46H180" stroke="#cad1da" stroke-width="4"/>
+    </g>
+    <g id="double" stroke="currentColor" fill="none">
+      <rect x="16" y="10" width="164" height="42"/>
+      <path d="M16 38H180M16 40H180"/>
+    </g>
+    <g id="row">
+      <rect width="52" height="69" rx="2"/>
+      <rect x="56" width="52" height="69" rx="2"/>
+      <rect x="112" width="52" height="69" rx="2"/>
+    </g>
+  </defs>
+  <g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" text-anchor="middle" font-weight="600" fill="#182438">
+    <g transform="translate(20 16)" color="#225069">
+      <use href="#paper"/>
+      <use href="#double"/>
+      <text x="98" y="30" fill="currentColor">班 前 交 底</text>
+      <g fill="#c3d6e3">
+        <rect x="16" y="58" width="164" height="94" rx="2"/>
+        <rect x="16" y="156" width="164" height="66" rx="2" opacity=".7"/>
+      </g>
+      <text x="98" y="267" font-size="20">保留原比例</text>
+    </g>
+    <g transform="translate(232 16)" color="#d0011d">
+      <use href="#paper"/>
+      <use href="#double"/>
+      <text x="98" y="30" fill="currentColor">工 作 汇 报</text>
+      <g fill="#f0c5cc" transform="translate(37 58) scale(.745)">
+        <use href="#row"/>
+        <use href="#row" y="74" opacity=".75"/>
+        <use href="#row" y="148"/>
+      </g>
+      <text x="98" y="267" font-size="20">统一竖格</text>
+    </g>
+    <g transform="translate(444 16)" color="#a34522">
+      <use href="#paper"/>
+      <path d="M17 11V34M16 37H180" stroke="currentColor" stroke-width="2"/>
+      <circle cx="175" cy="23" r="4" fill="currentColor"/>
+      <text x="26" y="28" text-anchor="start" fill="currentColor">整改前后</text>
+      <g fill="#efcfae">
+        <rect x="16" y="58" width="80" height="80" rx="2"/>
+        <rect x="100" y="58" width="80" height="80" rx="2" opacity=".7"/>
+        <rect x="16" y="142" width="80" height="80" rx="2"/>
+        <rect x="100" y="142" width="80" height="80" rx="2" opacity=".7"/>
+      </g>
+      <text x="98" y="267" font-size="20">正方格</text>
+    </g>
+    <g transform="translate(656 16)" color="#154b83">
+      <use href="#paper"/>
+      <rect x="16" y="10" width="164" height="27" fill="currentColor"/>
+      <text x="26" y="29" text-anchor="start" fill="#fff">施工日志</text>
+      <g fill="#aecbea">
+        <rect x="16" y="58" width="164" height="98" rx="2"/>
+        <rect x="16" y="160" width="80" height="62" rx="2" opacity=".7"/>
+        <rect x="100" y="160" width="80" height="62" rx="2" opacity=".7"/>
+      </g>
+      <text x="98" y="267" font-size="20">首图通栏</text>
+    </g>
+  </g>
+</svg>
