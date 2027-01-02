@@ -356,13 +356,13 @@
       "number": "Y01",
       "category": "dao",
       "name": "现场拍照",
-      "description": "使用本机布局 · 经纬度、地址、时间、天气。默认搭配弧形角标，不显示某日防伪码。",
-      "version": 7,
+      "description": "现场拍照 · 经度、纬度与坐标系分行示意。1.0.34 使用本机布局，经纬度仍合并显示。海拔、天气和备注可在编辑内容中开启。",
+      "version": 8,
       "kind": "native",
       "template": "templates/mark52.json",
       "thumbnail": "previews/mark52.png",
-      "sha256": "a009dc1b2dadfa6a15c86ec5f534b815381c518578a97d2ce06e76f9dcc44bf6",
-      "thumbnailSha256": "ca67f5d9c75a950eb8c937ace24c86f2212837a17b6b240bb84d874d024cab69"
+      "sha256": "20eea9c5c10ac86996f068b135a70445a3ebf5877ac0c6273587ad93d5854a6f",
+      "thumbnailSha256": "f0f073e48e355715bbe3ad0a22fce7074ffff3e396c2d92efc60a8b3122f861e"
     },
     {
       "id": "mark45",
