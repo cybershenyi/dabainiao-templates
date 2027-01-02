@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6129",
   "name": "宝宝成长记录",
-  "version": 3,
+  "version": 5,
   "description": "使用本机布局 · 时间、宝宝昵称、出生日期、天气、成长记录",
   "baseId": 6129,
   "native": true

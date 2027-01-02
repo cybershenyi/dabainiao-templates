@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark103",
   "name": "物业快捷输入水印",
-  "version": 3,
+  "version": 6,
   "description": "使用本机布局 · 橙色标题、日期、巡检类型、天气、巡检人、问题备注、巡检地点",
   "baseId": 103,
   "native": true

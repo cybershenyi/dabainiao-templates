@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark4",
   "name": "执勤水印",
-  "version": 2,
+  "version": 4,
   "description": "使用本机布局 · 执勤巡逻、时间、地点、备注",
   "baseId": 4,
   "native": true

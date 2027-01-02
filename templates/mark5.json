@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark5",
   "name": "会议记录",
-  "version": 2,
+  "version": 4,
   "description": "使用本机布局 · 标题、拍摄时间、地点",
   "baseId": 5,
   "native": true

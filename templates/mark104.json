@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark104",
   "name": "考勤打卡（地图）",
-  "version": 3,
+  "version": 6,
   "description": "使用本机布局 · 分段时钟、日期、地点、可选地图和验证说明",
   "baseId": 104,
   "native": true

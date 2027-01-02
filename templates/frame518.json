@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "frame518",
   "name": "001",
-  "description": "大白鸟彩色圆标、镜头参数和时间地点可逐排替换",
-  "version": 3,
+  "description": "标志可单独更换、显示或隐藏。下方两排文字可分别选择镜头参数、时间和地点、时间和经纬度等内容。",
+  "version": 5,
   "baseId": -518,
   "frame": {
     "size": 1,

@@ -2,12 +2,12 @@
   "schema": 1,
   "id": "frame502",
   "name": "胶片底栏",
-  "description": "黑色窄底栏，金色小字记录时间和镜头参数",
-  "version": 3,
+  "description": "黑色胶片底栏随字号调整高度，中间显示品牌和型号，两侧记录时间与镜头参数。",
+  "version": 5,
   "baseId": -502,
   "frame": {
     "time": true,
-    "model": false,
+    "model": true,
     "lens": true,
     "accent": "#CE9238"
   }

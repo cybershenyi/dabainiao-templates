@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark53",
   "name": "时间地点天气",
-  "version": 3,
+  "version": 6,
   "description": "使用本机布局 · 时间、日期、星期、天气、地点",
   "baseId": 53,
   "native": true

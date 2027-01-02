@@ -3,13 +3,13 @@
   "id": "frame517",
   "name": "哈苏橙点",
   "description": "橙点分隔时间和地点，可开启机型",
-  "version": 3,
+  "version": 5,
   "baseId": -517,
   "frame": {
     "time": true,
     "location": 2,
     "lens": false,
     "badge": true,
-    "model": false
+    "model": true
   }
 }

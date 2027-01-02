@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "frame501",
   "name": "经典参数",
-  "description": "左下角分行显示镜头参数、坐标和时间",
-  "version": 2,
+  "description": "左下角分行显示品牌、型号、镜头参数、坐标和时间。",
+  "version": 4,
   "baseId": -501,
   "frame": {
     "size": 0,
@@ -11,7 +11,7 @@
     "vertical": 2,
     "horizontal": 0,
     "time": true,
-    "model": false,
+    "model": true,
     "lens": true,
     "lineSpacing": 100
   }

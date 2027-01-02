@@ -3,13 +3,13 @@
   "id": "frame514",
   "name": "双反底栏",
   "description": "双反相机标志与拍摄时间地点",
-  "version": 3,
+  "version": 5,
   "baseId": -514,
   "frame": {
     "time": true,
     "location": 2,
     "lens": false,
     "badge": true,
-    "model": false
+    "model": true
   }
 }

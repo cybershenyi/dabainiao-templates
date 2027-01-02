@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark27",
   "name": "红色图钉水印",
-  "version": 3,
+  "version": 6,
   "description": "使用本机布局 · 居中时间、日期、红色图钉与地点",
   "baseId": 27,
   "native": true

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark19",
   "name": "小时刻水印",
-  "version": 2,
+  "version": 4,
   "description": "使用本机布局 · 时间、地点",
   "baseId": 19,
   "native": true

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6127",
   "name": "秒表水印",
-  "version": 2,
+  "version": 4,
   "description": "使用本机布局 · 拍摄时间、自定义文字、地点",
   "baseId": 6127,
   "native": true

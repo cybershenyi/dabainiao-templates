@@ -1,56 +1,50 @@
 [
   {
+    "id": "bird",
+    "name": "大白鸟",
+    "templates": [
+      "frame518",
+      "lucy400",
+      "frame513"
+    ]
+  },
+  {
     "id": "mi",
     "name": "某米",
     "templates": [
       "frame501",
       "frame502",
       "frame503",
-      "frame504",
       "frame505",
-      "frame506",
       "frame507",
-      "frame519"
+      "frame519",
+      "frame504",
+      "frame506"
     ]
   },
   {
     "id": "black",
     "name": "黑厂",
     "templates": [
-      "frame518",
       "frame514",
-      "frame515",
       "frame516",
-      "frame517"
-    ]
-  },
-  {
-    "id": "film",
-    "name": "胶片",
-    "templates": [
-      "frame513",
-      "lucy400"
+      "frame517",
+      "frame515"
     ]
   },
   {
     "id": "tx",
     "name": "某讯",
     "templates": [
-      "frame508",
       "mark29",
-      "frame509",
       "mark0",
       "mark1",
-      "frame510",
       "mark2",
       "mark3",
       "mark4",
       "mark5",
       "mark6",
-      "frame511",
-      "mark7",
-      "mark109",
-      "mark39"
+      "mark7"
     ]
   },
   {
@@ -58,15 +52,15 @@
     "name": "某道",
     "templates": [
       "mark52",
+      "mark45",
+      "mark48",
+      "mark32",
+      "frame512",
       "mark106",
       "mark47",
       "mark46",
-      "mark45",
       "mark105",
-      "mark31",
-      "mark48",
-      "mark32",
-      "frame512"
+      "mark31"
     ]
   },
   {
@@ -77,35 +71,33 @@
       "mark118",
       "mark9",
       "mark28",
-      "mark14",
       "mark6127",
       "mark202",
       "mark200",
       "mark6104",
       "mark6106",
+      "mark14",
       "mark43",
       "mark6152",
       "mark6154",
       "mark44",
-      "mark6157",
       "mark17",
-      "mark6135",
       "mark18",
       "mark6146",
       "mark19",
       "mark6114",
       "mark6107",
-      "mark6151",
-      "mark6144",
-      "mark6147",
       "mark26",
       "mark20",
-      "mark6126",
-      "mark6136",
       "mark6105",
       "mark6112",
+      "mark6157",
+      "mark6151",
+      "mark6144",
       "mark6129",
-      "mark6140"
+      "mark6140",
+      "mark6126",
+      "mark6136"
     ]
   },
   {
@@ -113,30 +105,14 @@
     "name": "某克",
     "templates": [
       "mark51",
-      "mark103",
-      "mark110",
       "mark27",
       "mark11",
       "mark104",
       "mark53",
-      "mark113"
-    ]
-  },
-  {
-    "id": "other",
-    "name": "其他",
-    "templates": [
-      "mark10",
-      "mark33",
-      "mark34",
-      "mark35",
-      "mark36",
-      "mark37",
-      "mark38",
-      "mark40",
-      "mark49",
-      "mark107",
-      "mark115"
+      "mark113",
+      "mark103",
+      "mark115",
+      "mark110"
     ]
   }
 ]

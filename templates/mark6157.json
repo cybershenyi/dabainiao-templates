@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6157",
   "name": "自动数钢筋",
-  "version": 2,
+  "version": 4,
   "description": "需 1.0.2 及以上 · 钢筋数量、材料名称、牌号、规格",
   "baseId": 6157,
   "native": true

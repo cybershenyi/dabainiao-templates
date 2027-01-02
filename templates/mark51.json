@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "mark51",
   "name": "考勤打卡",
-  "version": 3,
-  "description": "使用本机布局 · 绿色打卡标签、时间、日期、地点、可选验证说明",
+  "version": 7,
+  "description": "使用本机布局 · 绿色打卡标签、时间、日期、地点、经纬度、备注和可选验证说明",
   "baseId": 51,
   "native": true
 }

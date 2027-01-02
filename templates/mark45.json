@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark45",
   "name": "通用水印",
-  "version": 4,
+  "version": 7,
   "description": "使用本机布局 · 现场水印、主题、经纬度、地址。默认搭配弧形角标，不显示某日防伪码。",
   "baseId": 45,
   "native": true

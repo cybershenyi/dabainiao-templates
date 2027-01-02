@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6106",
   "name": "工程水印-无遮挡",
-  "version": 2,
+  "version": 4,
   "description": "需 1.0.2 及以上 · 工程名称、施工区域、施工内容、拍摄时间、天气、地点",
   "baseId": 6106,
   "native": true

@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark105",
   "name": "工程水印",
-  "version": 3,
+  "version": 6,
   "description": "使用本机布局 · 大标题、时间、地址、经纬度。默认搭配弧形角标，不显示某日防伪码。",
   "baseId": 105,
   "native": true

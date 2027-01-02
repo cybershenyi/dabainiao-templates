@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark43",
   "name": "物业水印",
-  "version": 3,
+  "version": 5,
   "description": "使用本机布局 · 标题、时间、天气、内容、地点",
   "baseId": 43,
   "native": true

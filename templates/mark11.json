@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "mark11",
   "name": "国家电网水印",
-  "version": 3,
-  "description": "使用本机布局 · 黑框表格、工程名称、施工部位、拍摄时间",
+  "version": 6,
+  "description": "使用本机布局 · 半透明白底、工程名称、施工部位、日期和地点",
   "baseId": 11,
   "native": true
 }

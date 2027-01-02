@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark47",
   "name": "疫情防控",
-  "version": 4,
+  "version": 6,
   "description": "使用本机布局 · 时间、体温、天气、备注。默认搭配弧形角标，不显示某日防伪码。",
   "baseId": 47,
   "native": true

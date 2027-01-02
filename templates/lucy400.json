@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "lucy400",
   "name": "Lucy400",
-  "version": 4,
+  "version": 5,
   "description": "片号表示你在本机用 Lucy400 拍的第几张照片。批量添加时按本批顺序从 01 开始编号。 切换其他样式再切回来，保留这张照片原来的片号。",
   "baseId": -400,
   "native": true

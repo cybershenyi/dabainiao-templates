@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark6140",
   "name": "宝宝日记水印",
-  "version": 3,
+  "version": 5,
   "description": "使用本机布局 · 日记标题、宝宝昵称、出生日期、天气、时间",
   "baseId": 6140,
   "native": true

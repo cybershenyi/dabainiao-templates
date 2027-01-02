@@ -3,7 +3,7 @@
   "id": "frame519",
   "name": "经典圆标",
   "description": "底部显示徕卡圆标、拍摄参数、经纬度和日期时间，可更换标志并调整对齐方式",
-  "version": 2,
+  "version": 4,
   "baseId": -519,
   "frame": {
     "size": 1,
@@ -11,7 +11,7 @@
     "vertical": 2,
     "location": 1,
     "time": true,
-    "model": false,
+    "model": true,
     "lens": true,
     "badge": true,
     "logo": 15

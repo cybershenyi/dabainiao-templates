@@ -47,12 +47,6 @@
   "mark106": {
     "purpose": "时间地点"
   },
-  "mark6135": {
-    "purpose": "时间地点"
-  },
-  "mark6147": {
-    "purpose": "时间地点"
-  },
   "mark6127": {
     "purpose": "时间地点"
   },
@@ -132,6 +126,10 @@
     "purpose": "其他"
   },
   "mark6140": {
+    "purpose": "其他"
+  },
+  "frame518": {
+    "displayName": "大白鸟",
     "purpose": "其他"
   }
 }

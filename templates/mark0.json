@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "mark0",
   "name": "铭记这一刻",
-  "version": 3,
+  "version": 5,
   "description": "使用本机布局 · 时间、内容、地点",
   "baseId": 0,
   "native": true

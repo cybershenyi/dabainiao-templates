@@ -3,7 +3,7 @@
   "id": "frame513",
   "name": "LCD 胶片日期",
   "description": "右下角橙色七段日期戳",
-  "version": 2,
+  "version": 3,
   "baseId": -513,
   "frame": {
     "size": 1,
